@@ -1,0 +1,13 @@
+{
+  "name": "demirtas/erp",
+  "description": "Demirtas Yapi Market On Muhasebe, Coklu Depo ve Saha Satis ERP",
+  "type": "project",
+  "require": {
+    "php": ">=8.2",
+    "ext-pdo": "*",
+    "ext-pdo_mysql": "*",
+    "ext-mysqli": "*",
+    "ext-mbstring": "*",
+    "ext-xml": "*"
+  }
+}
