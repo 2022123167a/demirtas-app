@@ -18,6 +18,12 @@
     },
     "plugins": [
       "expo-status-bar"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "39298ca2-3f9a-413a-9efd-10d6ee4b79e4"
+      }
+    },
+    "owner": "a77sherif"
   }
 }
