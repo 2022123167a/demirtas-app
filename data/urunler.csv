@@ -1,0 +1,499 @@
+﻿Stok Kodu,Ürün Adı,Kategori,Birim,Birim Çevrim,Alış Fiyatı,Satış Fiyatı,KDV,Merkez Depo,OSB Depo,Kritik Stok,Barkod,Tedarikçi
+CMN-0001,"Çimento CEM I 42,5 R 50 kg",Çimento,TORBA,1 torba = 50 kg,245,310.03,%20,230,98,50,8693060641898,Doğan Yapı San. ve Tic. A.Ş.
+CMN-0002,"Çimento CEM I 42,5 R 25 kg",ÇIMENTO,trb,,122.5,"172,30",20,375,315,,8699779063426,ERDOĞAN ELEKTRIK SAN. VE TIC. A.Ş.
+CMN-0003,"Çimento CEM II/A-M 42,5 R 50 kg",Çimento,TORBA,1 torba = 50 kg,"232,00","301,75",%20,175,94,,8693822054478,Kaplan Elektrik
+CMN-0004,"Çimento CEM II/A-M 42,5 R 25 kg",Çimento,trb,1 torba = 25 kg,116,"₺167,75",%20,31,0,,8697011681704,Kara
+CMN-0005,"Çimento CEM II/B-M 32,5 R 50 kg",Çimento,torba,1 torba = 50 kg,"214,00",266.85,20,303,222,10,8697669144781,Kemal Kocabaş - Kocabaş Elektrik
+CMN-0006,"Çimento CEM II/B-M 32,5 R 25 kg",Çimento,TORBA,1 torba = 25 kg,"107,00 TL","151,43","0,20",92,0,25,8699639977450,Uysal Hırdavat San. Tic. Ltd. Şti.
+CMN-0007,Çimento Beyaz Çimento 50 kg,ÇIMENTO,TORBA,1 torba = 50 kg,410,506.48,20,0,49,10,8694954821198,ERDOĞAN YAPI MARKET A.Ş.
+CMN-0008,Çimento Beyaz Çimento 25 kg,Çimento,Torba,1 torba = 25 kg,"₺205,00","248,74","0,20",150,40,10,8696369816875,Özkan Elektrik
+HRC-0001,Sönmüş Kireç 20 kg,Harç ve Yapıştırıcı,trb,1 torba = 20 kg,95,112.02,20,280,0,20,8694725583317,Özdemir
+HRC-0002,Saten Alçı 25 kg,HARÇ VE YAPIŞTIRICI,torba,1 torba = 25 kg,"165,00",231,20,164,164,25,8697187901569,Erkan Kara - Kara Elektrik
+,Kara Sıva Alçısı 35 kg,harç ve yapıştırıcı,TORBA,1 torba = 35 kg,190,"272,14",%20,116,366,25,8696538268955,COŞKUN HIRDAVAT A.Ş.
+HRC-0004,Makine Sıvası 30 kg,Harç ve Yapıştırıcı,torba,,210,255.43,"0,20",59,387,25,8690496058658,KAYA NALBUR LTD. ŞTI.
+HRC-0005,Seramik Yapıştırıcı 25 kg,harç ve yapıştırıcı,torba,1 torba = 25 kg,180,230.32,%20,342,330,100,8696444203187,Kemal Kocabaş
+HRC-0006,Esnek Seramik Yapıştırıcı 25 kg,Harç ve Yapıştırıcı,TORBA,,260,"340,16","0,20",183,85,10,8695845938841,Çelik Tesisat Tic. Ltd. Şti.
+HRC-0007,Derz Dolgu Beyaz 5 kg,HARÇ VE YAPIŞTIRICI,TORBA,1 torba = 5 kg,"95,00","118,69 TL",%20,190,263,10,8693373381795,Recep
+HRC-0008,Derz Dolgu Antrasit 5 kg,Harç ve Yapıştırıcı,TORBA,torba,"105,00 TL","148,25",20,69,213,5,8699837657925,KEMAL KOCABAŞ - KOCABAŞ ELEKTRIK
+HRC-0009,Isı Yalıtım Yapıştırıcı 25 kg,harç ve yapıştırıcı,TORBA,1 torba = 25 kg,230,331.47,20,223,232,25,8692038338853,DUMAN TAAHHÜT A.Ş.
+HRC-0010,Isı Yalıtım Sıvası 25 kg,HARÇ VE YAPIŞTIRICI,Torba,1 torba = 25 kg,240,"₺334,04","0,20",335,186,50,8696851445507,HASAN DOĞAN - DOĞAN NALBUR
+HRC-0011,Tamir Harcı 25 kg,Harç ve Yapıştırıcı,trb,1 torba = 25 kg,,"348,26",%20,13,119,25,8691724051656,Başaran Gayrimenkul
+HRC-0012,Şap Malzemesi 25 kg,HARÇ VE YAPIŞTIRICI,trb,1 torba = 25 kg,170,235.56,%20,75,331,50,8690545965616,Coşkun Hırdavat A.Ş.
+HRC-0013,Kendinden Yayılan Şap 25 kg,Harç ve Yapıştırıcı,trb,1 torba = 25 kg,390,"465,78",18,348,34,20,8693915821246,Karaca Boya
+DMR-0001,İnşaat Demiri Ø8 B420C,İnşaat Demiri,kg,1 ton = 1000 kg,25.33,"31,79",%20,27040,12800,5,8697362818828,Yusuf Kara
+DMR-0002,İnşaat Demiri Ø10 B420C,İnşaat Demiri,kg,1 ton = 1000 kg,26.03,"37,57",20,19815,7368,10,8692420373578,Hasan
+DMR-0003,İnşaat Demiri Ø12 B420C,i̇nşaat demiri,kg,1 ton = 1000 kg,"24,08","29,56",%20,5779,9345,50,8695574860420,Başaran Gayrimenkul
+DMR-0004,İnşaat Demiri Ø14 B420C,İnşaat Demiri,KG,1 ton = 1000 kg,"24,76","33,44 KDV dahil",20,5481,22539,,8699235765727,Karakaya
+DMR-0005,İnşaat Demiri Ø16 B420C,İnşaat Demiri,kilo,1 ton = 1000 kg,"24,42","33,13","0,20",24261,16869,50,8697641324675,Karaca Boya Tic. Ltd. Şti.
+DMR-0006,İnşaat Demiri Ø18 B420C,İNŞAAT DEMIRI,kilo,1 ton = 1000 kg,23.98,"32,18",20,10559,26872,10,8692833716207,Kara Yapı Malzemeleri San. Tic. Ltd. Şti.
+DMR-0007,İnşaat Demiri Ø20 B420C,İnşaat Demiri,kilo,1 ton = 1000 kg,"26,33","18,53","0,20",24966,18,25,8696936649851,Aydın Mimarlık
+DMR-0008,İnşaat Demiri Ø22 B420C,İNŞAAT DEMIRI,kg,1 ton = 1000 kg,"25,56",32.63,"0,20",22049,5516,50,8697565729822,Doğan
+DMR-0009,İnşaat Demiri Ø25 B420C,i̇nşaat demiri,Kg,1 ton = 1000 kg,25.76,"30,92",%20,24484,14050,25,8691531624265,HASAN DOĞAN - DOĞAN NALBUR
+DMR-0010,İnşaat Demiri Ø28 B420C,İnşaat Demiri,Kg,1 ton = 1000 kg,24.74,"32,11",%20,17232,15517,,8696918086469,Şimşek Taahhüt
+DMR-0011,İnşaat Demiri Ø32 B420C,İnşaat Demiri,kilo,1 ton = 1000 kg,24.57,"30,17",%20,6451,12920,,8691446149105,Süleyman Şahin
+DMR-0012,Hasır Çelik Q200 (5 mm),i̇nşaat demiri,adt,,"2.081,52","2.729,27",%20,58,288,,8691385095693,KILIÇ YAPI MARKET A.Ş.
+DMR-0013,Hasır Çelik Q220 (6 mm),İnşaat Demiri,Adet,,1606.85,2266.1,20,354,273,5,8697012880267,AKBULUT YAPI MALZEMELERI TIC. LTD. ŞTI.
+DMR-0014,Hasır Çelik Q240 (7 mm),İnşaat Demiri,ADET,,2126.32,"2.727,25",20,240,44,,8699280215536,Çelik
+DMR-0015,Hasır Çelik Q260 (8 mm),İNŞAAT DEMIRI,adt,,"1.895,96 TL",2664.22,20,117,146,10,8694912284164,Coşkun Hırdavat
+DMR-0016,Bağ Teli 2 mm,İnşaat Demiri,kg,1 rulo = 25 kg,58,"74,02",%18,680,716,,8699622369606,Kemal Kocabaş
+DVR-0001,Gazbeton Blok 60x25x10,Duvar Malzemesi,adt,,48,"59,23",20,265,75,10,8695870076211,Kaplan
+DVR-0002,Gazbeton Blok 60x25x15,Duvar Malzemesi,ADET,,69,80.01,"0,20",34,79,,8692204871382,ERDOĞAN YAPI MARKET A.Ş.
+DVR-0003,Gazbeton Blok 60x25x20,Duvar Malzemesi,ad.,,"92,00","124,99",%20,103,368,10,8698602976841,ASLAN HIRDAVAT SAN. TIC. LTD. ŞTI.
+DVR-0004,"Yatay Delikli Tuğla 19x19x13,5",DUVAR MALZEMESI,Adet,,"9,50","₺12,06",%20,317,314,25,8694885148548,Özdemir Seramik Tic. Ltd. Şti.
+DVR-0005,"Düşey Delikli Tuğla 19x19x13,5",duvar malzemesi,ADET,,"11,50",14.69,%20,0,0,100,8693995759699,Hüseyin Sarı
+DVR-0006,Bims Blok 39x19x19,Duvar Malzemesi,ADET,,"22,00",26.7,%20,185,189,,8694928522243,DOĞAN YAPI SAN. VE TIC. A.Ş.
+DVR-0007,Briket 40x20x20,Duvar Malzemesi,ADET,,"18,00 TL","25,59",20,85,228,10,8699676200542,Doğan Yapı
+BOY-0001,İç Cephe Silikonlu Boya Fildişi 15 L,BOYA,Kova,,"1.450,00","1.863,05",20,172,289,100,8699709260604,Akbulut Yapı
+BOY-0002,"İç Cephe Silikonlu Boya Fildişi 7,5 L",Boya,Kova,,"797,50","1.027,86",20,336,0,100,8696309432076,Erdoğan
+BOY-0003,"İç Cephe Silikonlu Boya Fildişi 2,5 L",Boya,Kova,,"₺290,00","353,26",20,80,33,20,8690726059851,Erdoğan Elektrik San. ve Tic. A.Ş.
+BOY-0004,İç Cephe Silikonlu Boya Gri 15 L,Boya,KOVA,,1450,"1.792,39",%20,274,40,,8695211462758,Çelik Tesisat
+BOY-0005,"İç Cephe Silikonlu Boya Gri 7,5 L",Boya,KOVA,,"₺797,50","₺1.112,78",20,246,140,25,8696156512010,Aydın
+BOY-0006,"İç Cephe Silikonlu Boya Gri 2,5 L",BOYA,KOVA,,290,"372,72 TL",%20,356,47,5,8696745574542,Hasan
+BOY-0007,İç Cephe Silikonlu Boya Beyaz 15 L,Boya,Kova,,"1.450,00","2.084,09",%20,305,113,100,8692918307283,Aslan
+BOY-0008,"İç Cephe Silikonlu Boya Beyaz 7,5 L",Boya,Kova,,"797,50","1.102,96",20,12,239,50,8694045586258,Duman
+BOY-0009,"İç Cephe Silikonlu Boya Beyaz 2,5 L",BOYA,KOVA,,290,365.58,%20,0,147,5,8690688980651,Erdoğan
+BOY-0010,İç Cephe Silikonlu Boya Açık Mavi 15 L,Boya,Kova,,"1.450,00","2.092,64",20,352,15,100,8695299794048,Süleyman
+BOY-0011,"İç Cephe Silikonlu Boya Açık Mavi 7,5 L",boya,KOVA,,"797,50 TL","1.131,26",%20,206,0,10,8692503502529,Kara Nalbur
+BOY-0012,"İç Cephe Silikonlu Boya Açık Mavi 2,5 L",Boya,Kova,,290,366.2,20,175,390,,8698869566786,Hüseyin Sarı
+BOY-0013,İç Cephe Silikonlu Boya Kırık Beyaz 15 L,BOYA,Kova,,1450,"2.004,23",20,63,24,,8692212982292,Erdoğan Elektrik
+BOY-0014,"İç Cephe Silikonlu Boya Kırık Beyaz 7,5 L",Boya,Kova,,"797,50","977,69",%20,17,21,100,8696257716720,Kara Yapı Malzemeleri San. Tic. Ltd. Şti.
+BOY-0015,"İç Cephe Silikonlu Boya Kırık Beyaz 2,5 L",Boya,KOVA,,290,"335,43",20,36,176,50,8699522370979,Çelik Elektrik
+BOY-0016,İç Cephe Plastik Boya Bej 15 L,BOYA,KOVA,,"980,00 TL","1.142,95",%20,263,223,25,8694981645651,ÇETIN YAPI LTD. ŞTI.
+BOY-0017,"İç Cephe Plastik Boya Bej 7,5 L",Boya,Kova,,"539,00","764,23 TL",20,279,16,,8695410697845,Çetin
+BOY-0018,"İç Cephe Plastik Boya Bej 2,5 L",Boya,Kova,,"196,00",279.95,"0,20",186,79,50,8693192118794,Süleyman Şahin - Şahin Hırdavat
+BOY-0019,İç Cephe Plastik Boya Krem 15 L,Boya,KOVA,,980,1320.56,%20,21,230,100,8694586652283,Aslan Hırdavat
+BOY-0020,"İç Cephe Plastik Boya Krem 7,5 L",BOYA,Kova,,539,"665,89",%20,74,-73,20,8693849149775,Kılıç Yapı Market A.Ş.
+BOY-0021,"İç Cephe Plastik Boya Krem 2,5 L",BOYA,KOVA,,"₺196,00","242,56",20,106,225,100,8693755037128,Coşkun Hırdavat
+BOY-0022,İç Cephe Plastik Boya Kırık Beyaz 15 L,Boya,KOVA,,"980,00","1.351,86",%20,46,394,5,8698723948239,Erdoğan
+BOY-0023,"İç Cephe Plastik Boya Kırık Beyaz 7,5 L",BOYA,Kova,,"539,00 TL","₺681,08",%20,3,351,100,8697681353161,Özkan Elektrik
+BOY-0024,"İç Cephe Plastik Boya Kırık Beyaz 2,5 L",boya,Kova,,196,"243,95 TL",%20,123,335,20,8693618684643,Duman
+BOY-0025,İç Cephe Plastik Boya Gri 15 L,BOYA,Kova,,980,"1.290,69",20,154,381,10,8692680813968,Kemal
+BOY-0026,"İç Cephe Plastik Boya Gri 7,5 L",BOYA,Kova,,539,740.11,%20,364,97,10,8694670546207,Çetin Yapı
+BOY-0027,"İç Cephe Plastik Boya Gri 2,5 L",Boya,KOVA,,196,"233,07",20,355,13,25,8696459685541,Süleyman Şahin - Şahin Hırdavat
+BOY-0028,İç Cephe Plastik Boya Açık Mavi 15 L,BOYA,KOVA,,980,"1.256,43",20,0,0,100,8690079851355,Aydın
+BOY-0029,"İç Cephe Plastik Boya Açık Mavi 7,5 L",BOYA,Kova,,539,"₺754,00",20,133,325,100,8694651941717,Şimşek Taahhüt San. Tic. Ltd. Şti.
+BOY-0030,"İç Cephe Plastik Boya Açık Mavi 2,5 L",Boya,KOVA,,"₺196,00","269,55",20,177,7,25,8699436104691,Aslan Hırdavat
+BOY-0031,Dış Cephe Silikonlu Boya Kırık Beyaz 15 L,boya,Kova,,"1.950,00",2353.42,20,117,242,20,8699172411886,Aydın
+BOY-0032,"Dış Cephe Silikonlu Boya Kırık Beyaz 7,5 L",boya,KOVA,,1072.5,"₺1.541,35",%20,71,356,50,8695320428416,Kara Yapı
+BOY-0033,"Dış Cephe Silikonlu Boya Kırık Beyaz 2,5 L",BOYA,KOVA,,"390,00","521,10 TL",%20,199,248,20,8695759913019,Recep
+BOY-0034,Dış Cephe Silikonlu Boya Açık Mavi 15 L,Boya,Kova,,1950,"₺2.313,50",20,297,225,5,8699155021552,Aslan Hırdavat
+BOY-0035,"Dış Cephe Silikonlu Boya Açık Mavi 7,5 L",Boya,KOVA,,"1.072,50",1533.78,%20,228,289,100,8693542375495,Süleyman
+BOY-0036,"Dış Cephe Silikonlu Boya Açık Mavi 2,5 L",Boya,Kova,,"390,00 TL","547,79","0,20",109,398,,8699964776629,Aslan Hırdavat San. Tic. Ltd. Şti.
+BOY-0037,Dış Cephe Silikonlu Boya Somon 15 L,BOYA,Kova,,"1.950,00 TL","2.507,17","0,20",331,242,20,8690146952756,Akbulut Yapı
+BOY-0038,"Dış Cephe Silikonlu Boya Somon 7,5 L",Boya,Kova,,"1.072,50","1.495,42 TL",%20,50,234,,8691138860752,Başaran Gayrimenkul San. Tic. Ltd. Şti.
+BOY-0039,"Dış Cephe Silikonlu Boya Somon 2,5 L",Boya,Kova,,390,"564,91 TL",%20,184,0,10,8699006498298,Özdemir Seramik
+BOY-0040,Dış Cephe Silikonlu Boya Beyaz 15 L,BOYA,KOVA,,1950,2549.57,%20,0,111,50,8694385229471,Kemal
+,"Dış Cephe Silikonlu Boya Beyaz 7,5 L",Boya,Kova,,"1.072,50","₺1.268,99","0,20",0,384,5,8691813942506,Özkan Elektrik
+BOY-0042,"Dış Cephe Silikonlu Boya Beyaz 2,5 L",Boya,Kova,,390,"₺471,47",%20,147,363,100,8693957146604,Erdoğan Yapı
+BOY-0043,Dış Cephe Silikonlu Boya Fildişi 15 L,Boya,KOVA,,1.950,"2.621,85",%20,338,196,5,8695396240035,Karakaya
+BOY-0044,"Dış Cephe Silikonlu Boya Fildişi 7,5 L",Boya,Kova,,"1.072,50 TL","₺1.238,85",20,101,270,,8692413248623,Uysal
+BOY-0045,"Dış Cephe Silikonlu Boya Fildişi 2,5 L",BOYA,KOVA,,390,"542,14",20,351,yok,50,8699269111750,Keskin Nalbur
+BOY-0046,Dış Cephe Akrilik Boya Bej 15 L,Boya,KOVA,,"1.550,00",2129.74,20,70,222,20,8696875724985,Duman
+BOY-0047,"Dış Cephe Akrilik Boya Bej 7,5 L",Boya,KOVA,,"852,50",1108.35,%20,289,339,50,8697324367425,Şimşek Taahhüt
+BOY-0048,"Dış Cephe Akrilik Boya Bej 2,5 L",Boya,Kova,,"₺310,00","397,25",20,0,331,100,8699369673479,Çelik Elektrik
+BOY-0049,Dış Cephe Akrilik Boya Gri 15 L,boya,KOVA,,"1.550,00","1.982,87",%20,85,0,100,8692008753792,Özdemir Seramik Tic. Ltd. Şti.
+BOY-0050,"Dış Cephe Akrilik Boya Gri 7,5 L",Boya,Kova,,"852,50 TL","1.149,96",20,155,157,20,8692676876755,Yusuf Kara - Kara Nalbur
+BOY-0051,"Dış Cephe Akrilik Boya Gri 2,5 L",BOYA,KOVA,,"310,00 TL","₺427,99",20,0,267,20,8692520864532,HÜSEYIN SARI - SARI TESISAT
+BOY-0052,Dış Cephe Akrilik Boya Açık Mavi 15 L,boya,KOVA,,"1.550,00","1.914,97","0,20",19,377,,8698898178387,COŞKUN MIMARLIK LTD. ŞTI.
+BOY-0053,"Dış Cephe Akrilik Boya Açık Mavi 7,5 L",boya,KOVA,,852.5,1069.73,%20,301,9,100,8690786494616,KEMAL KOCABAŞ - KOCABAŞ İNŞAAT
+BOY-0054,"Dış Cephe Akrilik Boya Açık Mavi 2,5 L",Boya,Kova,,"310,00","367,35",%20,93,35,10,8694938196021,Karaca
+BOY-0055,Dış Cephe Akrilik Boya Fildişi 15 L,boya,KOVA,,"1.550,00",1878.07,%20,129,63,20,8692278571775,Kemal
+BOY-0056,"Dış Cephe Akrilik Boya Fildişi 7,5 L  (KULLANMA - SATIŞTAN KALKTI)",BOYA,KOVA,,"852,50","₺1.151,37",%20,254,43,,8696534554380,Kemal Kocabaş - Kocabaş Elektrik
+BOY-0057,"Dış Cephe Akrilik Boya Fildişi 2,5 L",Boya,KOVA,,310,"447,31","0,20",9,153,25,8699600129420,Keskin
+BOY-0058,Dış Cephe Akrilik Boya Beyaz 15 L,boya,KOVA,,1550,"2.151,98",%20,154,-91,50,8694790784879,Kaplan Elektrik
+BOY-0059,"Dış Cephe Akrilik Boya Beyaz 7,5 L",boya,Kova,,"₺852,50",1063.98,20,88,155,,8695552889771,Kılıç Yapı
+BOY-0060,"Dış Cephe Akrilik Boya Beyaz 2,5 L",BOYA,Kova,,310,"434,63",%20,373,253,20,8698277020023,Keskin Nalbur Ltd. Şti.
+BOY-0061,Astar Boya 15 L,boya,Kutu,,720,"₺905,72",20,226,32,,8699830581876,Coşkun Mimarlık
+BOY-0062,"Sentetik Yağlı Boya Beyaz 2,5 L",boya,adt,,640,"835,86",20,140,31,25,8696016631028,Karakaya Tesisat Ltd. Şti.
+BOY-0063,"Sentetik Yağlı Boya Siyah 0,75 L",BOYA,Ad,,"230,00",308.21,20,45,192,50,8698359210243,Çetin Yapı
+BOY-0064,"Antipas Gri 2,5 L",boya,Adet,,520,"614,05",20,398,3,50,"8,60E+12",Kara
+BOY-0065,Tiner Selülozik 1 L,Boya,Kutu,,140,"200,22",%20,214,349,25,8690821681261,Duman Taahhüt A.Ş.
+BOY-0066,Tiner Sentetik 1 L,Boya,KUTU,,"120,00",160.6,%20,328,151,100,8694109941955,Aslan
+BOY-0067,Boya Rulosu 25 cm,BOYA,ad.,,"85,00 TL","115,23 TL",%20,232,66,20,8694101546479,Kara Nalbur A.Ş.
+BOY-0068,"Boya Fırçası 2,5""",Boya,Ad,,"35,00",45.16,20,218,264,,8697142569353,Süleyman Şahin
+BOY-0069,Maskeleme Bandı 48 mm,Boya,ADET,,42,53.04,%20,0,66,25,8692426764271,Hüseyin
+BOY-0070,Örtü Naylonu 4x5 m,Boya,Ad,,"38,00",52.97,20,5,3,100,8692412501613,Erdoğan Elektrik San. ve Tic. A.Ş.
+YLT-0001,Taşyünü Levha 5 cm  (KULLANMA - SATIŞTAN KALKTI),Yalıtım,PAKET,1 paket = 6 adet,"210,00 TL","₺295,98",%20,129,358,50,8693592499844,DOĞAN YAPI SAN. VE TIC. A.Ş.
+YLT-0002,Taşyünü Levha 3 cm,Yalıtım,pk,1 paket = 6 adet,,220.69,20,326,0,10,8695468439084,ERDOĞAN YAPI MARKET A.Ş.
+YLT-0003,EPS Köpük 3 cm,yalıtım,ADET,,"38,00","49,11",18,321,121,5,8694604115738,Başaran Gayrimenkul
+YLT-0004,EPS Köpük 5 cm,YALITIM,ADET,,59,79.02,%20,13,397,25,8698968964254,Özkan
+YLT-0005,XPS Levha 3 cm,Yalıtım,ad.,,"72,00",84.19,%20,-63,357,50,8694813958874,KILIÇ YAPI MARKET A.Ş.
+YLT-0006,XPS Levha 5 cm,Yalıtım,Ad,,"118,00","149,92",20,150,305,50,8691234507148,BAŞARAN GAYRIMENKUL SAN. TIC. LTD. ŞTI.
+YLT-0007,Bitümlü Membran 3 mm,Yalıtım,Rulo,,"₺1.250,00","1.784,80",20,164,348,,8697040293800,RECEP YILDIZ - YILDIZ NALBUR
+YLT-0008,Bitümlü Membran 4 mm,Yalıtım,Rulo,,"1.490,00","1.815,73",%18,389,227,25,8695035717560,Hasan Doğan
+YLT-0009,Su Yalıtım Örtüsü (Çift Bileşen) 20 kg,yalıtım,Kova,,"1.850,00","2.407,46 TL",%20,42,332,25,8695094410075,Kılıç
+YLT-0010,Yalıtım Dübeli 12 cm,Yalıtım,ADET,,"3,50",4.65,"0,20",322,19,50,8697289368062,Doğan
+YLT-0011,Sıva Filesi 160 gr,Yalıtım,Rulo,,980,"1.129,02",%20,78,298,25,8697384932083,SÜLEYMAN ŞAHIN - ŞAHIN HIRDAVAT
+YLT-0012,Köşe Profili Fileli,YALITIM,Adet,,"28,00",36.09,20,34,19,20,8696369644966,Kaplan Elektrik Tic. Ltd. Şti.
+YLT-0013,Dilatasyon Bandı,Yalıtım,Rulo,,"210,00",282.74,%20,346,88,25,8698628083981,KAYA NALBUR LTD. ŞTI.
+SRM-0001,Seramik 30x60 Parlak Beyaz,Seramik,M2,"1 kutu = 1,44 m²","346,23 TL","275,28","0,20",397,224,,8693017455578,Yusuf Kara - Kara Nalbur
+BOY-0024,Seramik 30x60 Mat Gri,Seramik,m2,"1 kutu = 1,44 m²","335,68","403,14",%20,279,249,,8699254204818,Karaca Boya Tic. Ltd. Şti.
+SRM-0003,Seramik 30x60 Mermer Desen,seramik,m²,"1 kutu = 1,44 m²",319.41,"419,64","0,20",161,366,25,"8,60E+12",Kara
+SRM-0004,Seramik 30x60 Ahşap Desen,Seramik,metrekare,"1 kutu = 1,44 m²","306,83","416,51",20,103,70,100,8693502877984,Erdoğan Yapı
+SRM-0005,Seramik 60x60 Parlak Beyaz,Seramik,m²,"1 kutu = 1,44 m²","446,86","₺559,39",%20,46,202,100,8699491096511,Doğan Yapı San. ve Tic. A.Ş.
+SRM-0006,Seramik 60x60 Mat Gri,SERAMIK,metrekare,"1 kutu = 1,44 m²",446.11,"550,47",20,108,97,100,8698462258460,KARAKAYA TESISAT LTD. ŞTI.
+SRM-0007,Seramik 60x60 Mermer Desen,SERAMIK,M2,"1 kutu = 1,44 m²",399.07,"515,54","0,20",234,102,25,8691856778728,SÜLEYMAN ŞAHIN - ŞAHIN HIRDAVAT
+SRM-0008,Seramik 60x60 Ahşap Desen,Seramik,m²,"1 kutu = 1,44 m²","409,81 TL",503.96,20,244,60,20,8699701616911,ÖZDEMIR SERAMIK TIC. LTD. ŞTI.
+SRM-0009,Seramik 60x120 Parlak Beyaz,Seramik,m²,"1 kutu = 1,44 m²",669.35,912.2,%20,390,95,5,8699678763038,Kara Yapı
+SRM-0010,Seramik 60x120 Mat Gri,seramik,m2,"1 kutu = 1,44 m²","643,76",872.45,20,31,0,10,8695982523054,DOĞAN YAPI SAN. VE TIC. A.Ş.
+SRM-0011,Seramik 60x120 Mermer Desen,SERAMIK,m²,"1 kutu = 1,44 m²","758,32","1.079,77",%20,226,204,50,8690367816417,Coşkun Hırdavat A.Ş.
+SRM-0012,Seramik 60x120 Ahşap Desen,SERAMIK,M2,"1 kutu = 1,44 m²","789,25 TL","1.078,45",%20,34,86,5,8696212675116,Hüseyin Sarı
+SRM-0013,Seramik 20x50 Parlak Beyaz,Seramik,metrekare,"1 kutu = 1,44 m²","₺326,65",469.75,"0,20",390,129,5,8698612228947,DOĞAN YAPI SAN. VE TIC. A.Ş.
+SRM-0014,Seramik 20x50 Mat Gri,Seramik,m2,"1 kutu = 1,44 m²","₺261,50","351,42 TL",%20,137,121,100,8694462067873,Kemal Kocabaş - Kocabaş Elektrik
+SRM-0015,Seramik 20x50 Mermer Desen,Seramik,M2,"1 kutu = 1,44 m²",313.69,432.08,20,324,164,,8696228810150,Hasan Doğan - Doğan Nalbur
+SRM-0016,Seramik 20x50 Ahşap Desen,Seramik,M2,"1 kutu = 1,44 m²",258.95,321.52,%20,267,196,25,8693301382153,Doğan Yapı San. ve Tic. A.Ş.
+SRM-0017,Seramik 45x45 Parlak Beyaz,SERAMIK,m2,"1 kutu = 1,44 m²","310,56","359,95",%20,94,215,5,8693748837070,Akbulut Yapı Malzemeleri Tic. Ltd. Şti.
+SRM-0018,Seramik 45x45 Mat Gri,Seramik,m2,"1 kutu = 1,44 m²","₺302,06","416,58",%20,65,0,5,8694935372961,Çelik Elektrik
+SRM-0019,Seramik 45x45 Mermer Desen,SERAMIK,m2,"1 kutu = 1,44 m²","329,11",450.68,%20,288,225,25,8694913214054,Hasan Doğan
+SRM-0020,Seramik 45x45 Ahşap Desen,Seramik,m²,"1 kutu = 1,44 m²",311.2,"415,06",20,264,332,50,8691109875051,Recep Yıldız
+TSS-0001,PPR Boru Ø20 PN20,TESISAT,mt,1 boy = 4 m,52,61.86,%20,yok,100,20,8694460164611,Çetin
+TSS-0002,PPR Dirsek Ø20,Tesisat,ad.,,"12,00 TL",16.34,"0,20",346,80,20,8694522299756,Recep Yıldız - Yıldız Nalbur
+,PPR Te Ø20,tesisat,adt,,"₺16,00","18,99","0,20",246,331,25,8696557626927,Uysal Hırdavat San. Tic. Ltd. Şti.
+TSS-0004,PPR Boru Ø25 PN20,Tesisat,MT,1 boy = 4 m,"65,00 TL","78,27",20,1200,450,100,8691843934120,Yusuf Kara
+TSS-0005,PPR Dirsek Ø25,TESISAT,ADET,,"15,00",20.49,"0,20","12,5",394,,8693736872502,Özkan Elektrik
+TSS-0006,PPR Te Ø25,tesisat,Adet,,"₺20,00","27,96",20,283,94,50,8691436108402,Coşkun
+TSS-0007,PPR Boru Ø32 PN20,Tesisat,MT,1 boy = 4 m,"83,20","115,83",%20,1200,1200,20,8695399895522,Özkan Elektrik Tic. Ltd. Şti.
+TSS-0008,PPR Dirsek Ø32,Tesisat,ADET,,"19,20","23,07","0,20",105,251,,8692432822043,Kaya Nalbur
+TSS-0009,PPR Te Ø32,Tesisat,ADET,,"25,60","30,17",18,369,258,,8696261441342,ÇELIK TESISAT TIC. LTD. ŞTI.
+TSS-0010,PPR Boru Ø40 PN20,Tesisat,mt,1 boy = 4 m,"104,00","123,45",%20,450,300,20,8692355581338,Özkan Elektrik Tic. Ltd. Şti.
+TSS-0011,PPR Dirsek Ø40,TESISAT,adt,,24,"27,86",%20,37,315,10,8698169793400,Akbulut
+TSS-0012,PPR Te Ø40,Tesisat,Adet,,32,"37,31",20,27,68,25,8699403995598,Coşkun Hırdavat A.Ş.
+TSS-0013,PPR Boru Ø50 PN20,Tesisat,MT,1 boy = 4 m,130,"159,68",%20,0,450,,8695195498767,Uysal Hırdavat San. Tic. Ltd. Şti.
+TSS-0014,PPR Dirsek Ø50,tesisat,Ad,,"30,00","₺38,41","0,20",246,229,10,8699903621218,Yusuf Kara - Kara Nalbur
+TSS-0015,PPR Te Ø50,Tesisat,ADET,,"40,00","₺48,75",20,0,160,,8696301091766,Keskin Nalbur
+TSS-0016,PPR Boru Ø63 PN20,Tesisat,MT,1 boy = 4 m,"163,80","216,63","0,20",450,300,50,8699669560431,Çelik Tesisat
+TSS-0017,PPR Dirsek Ø63,Tesisat,Ad,,"37,80 TL","44,95",20,340,301,20,8693087047352,Karakaya Tesisat
+TSS-0018,PPR Te Ø63,Tesisat,Ad,,"50,40","72,22",20,113,371,20,8690906828345,Aslan Hırdavat San. Tic. Ltd. Şti.
+TSS-0019,"PVC Atık Su Borusu Ø50 0,5 m",tesisat,adt,,"47,50 TL","61,50",%20,0,307,,8698439826258,Erdoğan
+TSS-0020,PVC Atık Su Borusu Ø50 1 m,tesisat,Adet,,"95,00",125.06,%20,13,286,5,8696762095143,Kemal
+TSS-0021,PVC Atık Su Borusu Ø50 2 m,Tesisat,Adet,,"190,00","257,03",20,201,292,10,8696794968927,Süleyman Şahin - Şahin Hırdavat
+TSS-0022,PVC Atık Su Borusu Ø50 3 m,Tesisat,Adet,,"285,00",386.99,20,165,196,50,8696382364803,ERKAN KARA - KARA ELEKTRIK
+TSS-0023,PVC Dirsek Ø50 87°,tesisat,ADET,,"22,50","30,56",20,320,196,100,8692237095519,Başaran Gayrimenkul San. Tic. Ltd. Şti.
+TSS-0024,"PVC Atık Su Borusu Ø70 0,5 m",Tesisat,adt,,"66,50","91,46","0,20",247,189,5,8696944660152,Erkan Kara
+TSS-0025,PVC Atık Su Borusu Ø70 1 m,TESISAT,Adet,,133,"159,13 TL","0,20",0,124,50,8699685397967,Karaca
+TSS-0026,PVC Atık Su Borusu Ø70 2 m,Tesisat,ad.,,"266,00 TL","₺328,18",%20,89,277,,8692111439941,Akbulut
+TSS-0027,PVC Atık Su Borusu Ø70 3 m,tesisat,adt,,"399,00","458,91",20,281,35,25,8690075686043,Kaya Nalbur
+TSS-0028,PVC Dirsek Ø70 87°,Tesisat,adt,,"31,50","37,76",20,187,344,10,8696003833176,Kemal Kocabaş - Kocabaş İnşaat
+TSS-0029,"PVC Atık Su Borusu Ø100 0,5 m",Tesisat,adt,,"95,00","119,99",20,378,138,50,8696691835933,Hüseyin Sarı
+TSS-0030,PVC Atık Su Borusu Ø100 1 m,Tesisat,ad.,,"190,00","267,22",20,59,160,10,8699239636573,Hasan
+TSS-0031,PVC Atık Su Borusu Ø100 2 m,Tesisat,ADET,,380,"461,70",20,220,315,50,8698802826595,Karaca Boya Tic. Ltd. Şti.
+TSS-0032,PVC Atık Su Borusu Ø100 3 m,TESISAT,Adet,,"570,00",745.96,%20,56,249,10,8693340907454,Aydın
+TSS-0033,PVC Dirsek Ø100 87°,Tesisat,ADET,,"45,00","60,06 TL",20,104,91,5,8691435913489,ÇELIK ELEKTRIK A.Ş.
+TSS-0034,"PVC Atık Su Borusu Ø125 0,5 m",tesisat,Adet,,"118,75","152,50 + KDV","0,20",151,342,20,8692032760537,Yusuf Kara
+TSS-0035,PVC Atık Su Borusu Ø125 1 m,Tesisat,ad.,,"237,50 TL",340.54,%20,390,0,20,8696527293015,KARA YAPI MALZEMELERI SAN. TIC. LTD. ŞTI.
+TSS-0036,PVC Atık Su Borusu Ø125 2 m,Tesisat,Ad,,475,"548,57",%20,358,144,10,8690868886599,Aslan Hırdavat San. Tic. Ltd. Şti.
+TSS-0037,PVC Atık Su Borusu Ø125 3 m,Tesisat,Ad,,"712,50","1.006,61 TL",%20,111,185,5,8692922612571,Doğan
+TSS-0038,PVC Dirsek Ø125 87°,Tesisat,adt,,"56,25","₺66,33",20,90,131,20,8699209784693,Çelik
+TSS-0039,"Küresel Vana 1/2""",Tesisat,ad.,,"145,00 TL","177,11",%20,92,96,5,8697315716218,ÖZDEMIR SERAMIK TIC. LTD. ŞTI.
+TSS-0040,"Küresel Vana 3/4""",Tesisat,ADET,,"190,00","253,01",20,177,272,50,8693464909365,Erdoğan Elektrik
+TSS-0041,"Küresel Vana 1""",Tesisat,ad.,,280,"390,69",%20,232,0,20,8695870302280,HÜSEYIN SARI - SARI TESISAT
+TSS-0042,Batarya Lavabo,Tesisat,adt,,890,"1.265,52",20,43,326,,8690433570717,KAYA NALBUR LTD. ŞTI.
+TSS-0043,Batarya Eviye,Tesisat,ad.,,"1.050,00","1.213,23 TL",%20,254,42,10,8695904103098,Erkan Kara
+TSS-0044,Batarya Banyo,Tesisat,ad.,,"1.290,00","1.585,40","0,20",275,0,25,8698735190374,KARACA BOYA TIC. LTD. ŞTI.
+TSS-0045,Sifon Lavabo,tesisat,adt,,"120,00","173,33",20,46,102,100,8690023604174,ÖZDEMIR SERAMIK TIC. LTD. ŞTI.
+TSS-0046,Teflon Bant,tesisat,Ad,,"12,00","16,62",%20,114,52,,8695292345995,Süleyman
+TSS-0047,Petek Vanası Köşe,TESISAT,Adet,,"160,00","₺224,41",%20,173,117,20,8691606085106,Erdoğan Elektrik
+TSS-0048,Esnek Hortum 50 cm,Tesisat,Adet,,65,"91,16",20,99,230,,8699477338352,ŞIMŞEK TAAHHÜT SAN. TIC. LTD. ŞTI.
+TSS-0049,Gömme Rezervuar,Tesisat,ADET,,3850,"5.101,06 TL",20,298,0,5,8698100913973,ERKAN KARA - KARA ELEKTRIK
+TSS-0050,Klozet Kapağı,Tesisat,Ad,,640,"779,09 TL",20,38,164,,8693316868963,Hasan Doğan - Doğan Nalbur
+ELK-0001,"NYM Kablo 3x1,5 mm²",Elektrik,m,1 makara = 100 m,"21,00",24.52,"0,20",1200,100,25,8690489954011,Kara
+HRD-0029,"NYM Kablo 3x2,5 mm²",Elektrik,m,1 makara = 100 m,32,"37,01",20,1000,1000,25,8694533233152,Kılıç Yapı
+ELK-0003,NYM Kablo 3x4 mm²,ELEKTRIK,Metre,1 makara = 100 m,"49,00",37.6,20,600,200,5,8690006087499,Kaya Nalbur
+ELK-0004,NYM Kablo 3x6 mm²,Elektrik,Metre,1 makara = 100 m,"72,00","104,04",20,200,100,100,8691478470536,Keskin
+ELK-0005,"NYM Kablo 5x2,5 mm²",Elektrik,MT,1 makara = 100 m,"52,00","64,17",%20,1200,450,20,8697707488624,Kemal
+ELK-0006,NYM Kablo 5x4 mm²,Elektrik,mt,1 makara = 100 m,"80,00","94,82",20,0,600,25,8691791597323,Aydın Mimarlık
+ELK-0007,"NYA Kablo 1,5 mm²",Elektrik,mt,1 rulo = 100 m,7,"9,10",%20,0,1000,50,8699135984990,ŞIMŞEK TAAHHÜT SAN. TIC. LTD. ŞTI.
+ELK-0008,"NYA Kablo 2,5 mm²",Elektrik,MT,1 rulo = 100 m,"10,50",12.78,%20,1200,300,10,8690430135001,Erdoğan Yapı
+ELK-0009,NYA Kablo 4 mm²,ELEKTRIK,Metre,1 rulo = 100 m,"16,00","21,01","0,20",300,0,100,8691221602863,Özdemir Seramik
+ELK-0010,NYA Kablo 6 mm²,elektrik,m,1 rulo = 100 m,24,"31,82",20,300,0,5,8695085710573,Coşkun Hırdavat
+ELK-0011,Priz Topraklı Beyaz,Elektrik,adt,,68,"96,39",%20,294,397,,8690265676748,Akbulut
+ELK-0012,Priz Topraklı Krem,Elektrik,Adet,,"72,00","92,05",%20,235,81,100,8696085448749,Özdemir Seramik Tic. Ltd. Şti.
+ELK-0013,Anahtar Tekli Beyaz,ELEKTRIK,adt,,55,"74,84","0,20",374,324,20,8691021230761,Hasan Doğan - Doğan Nalbur
+ELK-0014,Anahtar Komütatör,Elektrik,Adet,,64,"80,22",%20,-71,37,50,8691937673379,Karaca Boya Tic. Ltd. Şti.
+ELK-0015,Sigorta 16A,Elektrik,adt,,85,"119,52 TL","0,20",15,118,100,8698270689067,Coşkun Mimarlık Ltd. Şti.
+ELK-0016,Sigorta 25A,Elektrik,adt,,92,131.54,%20,249,390,,8690364117449,Recep
+ELK-0017,Kaçak Akım Rölesi 40A 30mA,Elektrik,Adet,,"690,00",859.4,20,226,110,100,8695592712886,Karaca Boya Tic. Ltd. Şti.
+ELK-0018,Buat Sıva Altı,Elektrik,Adet,,6,"7,11",%20,169,315,,8691008116224,Çelik Elektrik A.Ş.
+ELK-0019,Spiral Boru 16 mm,elektrik,ad.,,"4,20","4,89","0,20",42,383,20,8695898410189,KEMAL KOCABAŞ - KOCABAŞ İNŞAAT
+ELK-0020,Spiral Boru 20 mm,elektrik,Ad,,"5,60",6.98,%20,70,353,50,8694600873915,Coşkun Mimarlık
+ELK-0021,Kablo Kanalı 16x16,ELEKTRIK,Ad,,"₺18,00","22,21",20,31,4,20,8698770995682,Aydın
+ELK-0022,Kablo Kanalı 40x40,Elektrik,Adet,,"46,00","66,40",%20,288,75,20,8690388805575,Akbulut Yapı
+ELK-0023,LED Ampul 9W,Elektrik,ADET,,"38,00 TL","53,14",20,353,276,50,8699741931487,Özkan Elektrik Tic. Ltd. Şti.
+ELK-0024,LED Ampul 12W,elektrik,ADET,,"48,00","58,88 TL","0,20",48,315,100,8694889302076,Kara Nalbur
+ELK-0025,LED Panel 60x60,Elektrik,adt,,520,"623,39",%20,325,0,25,8695408983349,Süleyman
+ELK-0026,Uzatma Kablosu 3'lü 3 m,ELEKTRIK,Adet,,165,"206,42",%20,196,68,25,8696843390372,Kılıç
+ELK-0027,Sıva Altı Kasa,elektrik,adt,,3.5,"4,71",20,309,111,100,8696059795558,Karaca
+ELK-0028,İzole Bant,ELEKTRIK,Adet,,"15,00","19,96",%20,22,210,10,8695373089060,COŞKUN MIMARLIK LTD. ŞTI.
+ELK-0029,Klemens 5'li,Elektrik,ad.,,22,"25,93",20,237,303,10,8695329649027,Çelik Tesisat
+CMN-0006,Sigorta Kutusu 12'li,ELEKTRIK,Ad,,"₺310,00","428,81","0,20",299,132,50,8697582992032,Başaran Gayrimenkul San. Tic. Ltd. Şti.
+HRD-0001,"Sunta Vidası 3,5x16 (200'lü)",hırdavat,kt,1 kutu = 200 adet,"19,60 TL",24.37,20,82,94,5,8690880050190,KAYA NALBUR LTD. ŞTI.
+,"Sunta Vidası 3,5x25 (200'lü)",Hırdavat,kt,1 kutu = 200 adet,"30,62",38.14,%20,0,24,100,8696888766057,Şimşek Taahhüt San. Tic. Ltd. Şti.
+HRD-0003,"Sunta Vidası 3,5x35 (200'lü)",Hırdavat,kt,1 kutu = 200 adet,"42,88 TL","61,01",%20,117,105,5,8690907054989,Özkan
+HRD-0004,Sunta Vidası 4x40 (200'lü),hırdavat,KUTU,1 kutu = 200 adet,"56,00 TL","76,16 TL",20,80,8,25,8699335367647,Kara Yapı
+HRD-0005,Sunta Vidası 4x50 (200'lü),hırdavat,KUTU,1 kutu = 200 adet,"70,00","88,92 TL",%20,289,7,,8698916058059,Hasan Doğan - Doğan Nalbur
+HRD-0006,Sunta Vidası 5x60 (200'lü),hırdavat,Kutu,1 kutu = 200 adet,"105,00","152,18",20,87,170,5,8698240914922,KEMAL KOCABAŞ - KOCABAŞ İNŞAAT
+HRD-0007,Sunta Vidası 5x70 (200'lü),Hırdavat,KUTU,1 kutu = 200 adet,-,"146,51",%20,210,51,20,8694286247413,ERDOĞAN ELEKTRIK SAN. VE TIC. A.Ş.
+HRD-0008,Sunta Vidası 6x80 (200'lü),Hırdavat,kt,1 kutu = 200 adet,"168,00","229,62",%20,232,259,100,8692405943543,Erdoğan Elektrik
+HRD-0009,Sunta Vidası 6x100 (200'lü),Hırdavat,kt,1 kutu = 200 adet,"210,00","301,52",20,290,191,50,8698130819559,Aslan
+HRD-0010,Plastik Dübel 6 mm (100'lü),Hırdavat,pk,1 paket = 100 adet,"27,00",34.26,20,314,49,50,8693383439035,Kemal Kocabaş
+HRD-0011,Çelik Dübel M6,Hırdavat,Adet,,"₺13,20","16,92",%20,301,357,10,8698354190526,Çetin Yapı Ltd. Şti.
+HRD-0012,Plastik Dübel 8 mm (100'lü),Hırdavat,Paket,1 paket = 100 adet,36,41.92,%20,172,179,,8693527677743,Süleyman
+HRD-0013,Çelik Dübel M8,hırdavat,Adet,,"17,60","22,71",%20,112,395,10,8697287616288,Karakaya Tesisat Ltd. Şti.
+HRD-0014,Plastik Dübel 10 mm (100'lü),HIRDAVAT,pk,1 paket = 100 adet,"45,00 TL","₺52,78","0,20",28,400,25,8693363845177,ASLAN HIRDAVAT SAN. TIC. LTD. ŞTI.
+TSS-0086,Çelik Dübel M10,hırdavat,Ad,,22,"25,47",20,248,220,20,8698327027477,KEMAL KOCABAŞ - KOCABAŞ ELEKTRIK
+HRD-0016,Plastik Dübel 12 mm (100'lü),Hırdavat,pk,1 paket = 100 adet,"54,00","68,38",%20,388,355,10,8691357245972,Akbulut Yapı
+HRD-0017,Çelik Dübel M12,HIRDAVAT,Ad,,26.4,"36,91 TL",20,28,207,20,8692523251568,Akbulut Yapı Malzemeleri Tic. Ltd. Şti.
+HRD-0018,Beton Matkap Ucu 4 mm,Hırdavat,Adet,,26,"31,13",20,331,86,5,8698181020195,KESKIN NALBUR LTD. ŞTI.
+HRD-0019,Metal Matkap Ucu 4 mm,Hırdavat,adt,,"20,80","29,17 TL",%20,50,278,50,8690720280442,Keskin Nalbur
+HRD-0020,Beton Matkap Ucu 5 mm,Hırdavat,Adet,,32.5,"29,18",%20,207,223,100,8696409166915,Karakaya Tesisat Ltd. Şti.
+HRD-0021,Metal Matkap Ucu 5 mm,Hırdavat,ADET,,"26,00","35,50","0,20",208,376,25,8694999486932,Akbulut Yapı Malzemeleri Tic. Ltd. Şti.
+HRD-0022,Beton Matkap Ucu 6 mm,hırdavat,adt,,"39,00",50.62,%20,10,0,,8693086044352,Recep Yıldız
+HRD-0023,Metal Matkap Ucu 6 mm,HIRDAVAT,adt,,"31,20","39,90",20,151,112,,8692527267961,Kaplan
+HRD-0024,Beton Matkap Ucu 8 mm,HIRDAVAT,Adet,,52,"71,13","0,20",24,392,50,8695432839674,Özdemir
+HRD-0025,Metal Matkap Ucu 8 mm,hırdavat,Ad,,"41,60",53.47,20,35,0,20,8699269209730,Kara
+HRD-0026,Beton Matkap Ucu 10 mm,HIRDAVAT,ADET,,65,"48,89",20,71,121,,8697860498935,Kemal Kocabaş - Kocabaş İnşaat
+HRD-0027,Metal Matkap Ucu 10 mm,Hırdavat,ADET,,52,"69,64",20,347,107,,8695508143346,YUSUF KARA - KARA NALBUR
+HRD-0028,Beton Matkap Ucu 12 mm,hırdavat,Adet,,78,103.05,%20,39,328,10,8695503596550,Özdemir Seramik
+HRD-0029,Metal Matkap Ucu 12 mm,Hırdavat,ADET,,62.4,90.31,%20,363,262,5,8691743257015,ASLAN HIRDAVAT SAN. TIC. LTD. ŞTI.
+HRD-0030,Beton Matkap Ucu 14 mm,Hırdavat,Adet,,"91,00 TL",125.15,20,232,320,5,8692359118745,HÜSEYIN SARI - SARI TESISAT
+HRD-0031,Metal Matkap Ucu 14 mm,HIRDAVAT,Ad,,"72,80",88.9,20,347,247,,8699973939411,Recep
+HRD-0032,Silikon Şeffaf 280 ml,Hırdavat,ad.,,"75,00 TL","89,22",%20,145,155,100,8697323593290,Özdemir
+HRD-0033,Silikon Beyaz 280 ml,Hırdavat,ADET,,"75,00","105,97",20,36,125,10,8694652843133,Kılıç Yapı Market A.Ş.
+HRD-0034,Poliüretan Köpük 750 ml,HIRDAVAT,ADET,,"145,00 TL",196.16,%20,31,384,25,8690842065906,Şimşek
+HRD-0035,Silikon Tabancası,Hırdavat,Adet,,"95,00","116,59","0,20",111,263,,8699213292467,Karakaya Tesisat
+HRD-0036,Çivi 5 cm (1 kg),hırdavat,Ad,,62,79.66,20,182,54,100,8696820840708,Duman Elektrik Ltd. Şti.
+HRD-0037,Çivi 7 cm (1 kg),Hırdavat,Ad,,62,"79,56",%20,179,195,10,8698336767050,Karakaya Tesisat Ltd. Şti.
+HRD-0038,Çivi 10 cm (1 kg),Hırdavat,Adet,,"₺64,00","90,48","0,20",82,400,,8691478069525,KESKIN NALBUR LTD. ŞTI.
+HRD-0039,İnşaat Eldiveni,hırdavat,adt,,"₺28,00","20,69",%20,134,104,,8698131207287,Çelik
+HRD-0040,Baret,Hırdavat,Adet,,120,"145,67",20,91,309,10,"8,60E+12",Doğan
+HRD-0041,Çelik Burun İş Ayakkabısı,HIRDAVAT,Adet,,890,"1.117,42","0,20",0,362,5,8696479006180,Erdoğan Elektrik San. ve Tic. A.Ş.
+HRD-0042,Su Terazisi 60 cm,HIRDAVAT,Ad,,180,"257,91",20,188,365,5,8698119050812,COŞKUN MIMARLIK LTD. ŞTI.
+HRD-0043,Şerit Metre 5 m,HIRDAVAT,Adet,,95,113.45,20,99,153,100,8699468462028,Özkan
+HRD-0044,Mala,HIRDAVAT,ad.,,"₺110,00",135.97,"0,20",353,77,,8692573190701,Kara Yapı Malzemeleri San. Tic. Ltd. Şti.
+HRD-0045,Spatula 10 cm,Hırdavat,ADET,,"45,00","54,96",20,305,139,10,8690894298007,Kemal
+HRD-0046,Kesme Taşı 115 mm,Hırdavat,adt,,"₺18,00","23,24",%20,112,244,10,8696226937712,DOĞAN YAPI SAN. VE TIC. A.Ş.
+HRD-0047,Kesme Taşı 230 mm,Hırdavat,ad.,,"42,00","52,70","0,20",206,276,,8692683363859,ASLAN HIRDAVAT SAN. TIC. LTD. ŞTI.
+HRD-0048,Zımpara Kağıdı No:80,HIRDAVAT,ad.,,9,"10,56 TL","0,20",71,154,,8699041749720,Kemal Kocabaş - Kocabaş İnşaat
+HRD-0049,Zımpara Kağıdı No:120,Hırdavat,ADET,,"9,00","11,40","0,20",18,259,,8699960723160,ÖZKAN ELEKTRIK TIC. LTD. ŞTI.
+HRD-0050,El Arabası,hırdavat,ad.,,"2.450,00","3.359,66",20,126,128,,8697244853589,Hasan
+HRD-0051,Kürek,HIRDAVAT,Ad,,260,"300,89",20,80,0,100,8697985899303,Karakaya
+HRD-0052,Kazma,Hırdavat,Ad,,310,"357,80",%20,280,151,,8694137597216,Uysal Hırdavat
+HRD-0053,Balyoz 5 kg,Hırdavat,ad.,,520,725.55,%20,"7,25",242,5,8698235731398,AKBULUT YAPI MALZEMELERI TIC. LTD. ŞTI.
+HRD-0054,Çekiç 500 gr,HIRDAVAT,ad.,,"165,00","227,11",%20,367,163,25,8694289478128,Kara
+HRD-0055,Pense,Hırdavat,ADET,,"190,00",255.42,20,133,65,10,8694367887958,Kemal Kocabaş
+HRD-0056,Tornavida Seti 6'lı,hırdavat,ad.,,240,"319,00",%20,100,231,10,8699691931179,DUMAN ELEKTRIK LTD. ŞTI.
+HRD-0057,Kontrplak 18 mm 125x250,HIRDAVAT,Ad,,"1.150,00","1.351,74 TL",20,142,273,25,8693349642707,Kara Nalbur A.Ş.
+HRD-0058,OSB 11 mm 122x244,hırdavat,Adet,,"₺640,00",828.08,20,296,bitti,20,8690851062603,Coşkun
+HRD-0059,Kalıp Yağı 30 L,Hırdavat,Ad,,"1.350,00 TL","1.791,41",%20,331,368,,8690018896669,Kaya Nalbur Ltd. Şti.
+HRD-0060,Streç Film,Hırdavat,ADET,,140,"174,80",%20,159,65,25,8693434860566,Coşkun
+HRD-0061,Emniyet Kemeri,HIRDAVAT,Ad,,"1.450,00 TL",1861.76,%20,267,397,20,8691313656453,Çetin Yapı Ltd. Şti.
+AGR-0001,Kum (Dere),AGREGA,Ton,,"650,00","808,19 TL",20,339,369,10,8699603808209,Hüseyin Sarı
+AGR-0002,Mıcır 0-5,AGREGA,TON,,"580,00 TL","₺821,53",%20,370,108,25,8693430970122,KAPLAN ELEKTRIK TIC. LTD. ŞTI.
+AGR-0003,Çakıl 15-25,Agrega,TON,,"610,00","756,13",%20,269,16,100,8692447977056,Çelik
+HRD-0062,Kapı Kasası Seti,hırdavat,Ad,,"₺4.200,00","5.227,85",10,375,70,100,8695784678105,Kara Yapı
+HRD-0063,Kapı Kolu Seti,Hırdavat,adt,,380,442.8,10,12,171,25,8694122366865,Coşkun Mimarlık
+HRD-0064,Mutfak Tezgahı Granit (mt),hırdavat,Adet,,2900,"4.198,21",%10,245,167,,8693043886087,Uysal Hırdavat
+KRS-0001,Ahşap Kalas 5x10 (4 m),Kereste ve Hurda,ad.,,210,"274,54 TL",%1,3.5,249,,8690220250303,Karaca Boya Tic. Ltd. Şti.
+KRS-0002,"Ahşap Kereste 2,5x15 (4 m)",Kereste ve Hurda,Ad,,"240,00 TL","295,44",1,330,190,50,8698419965939,COŞKUN HIRDAVAT A.Ş.
+KRS-0003,Hurda Demir (kg),kereste ve hurda,Kg,,"9,00","₺12,74",%1,720,516,20,8699249814923,Yusuf
+HRD-0065,Çivi 10 cm (1 kg) Pro,Hırdavat,ad.,,"74,59","87,92 + KDV",%20,102,279,50,8694236241386,Erkan Kara
+HRD-0066,Çivi 5 cm (1 kg) - İthal,Hırdavat,Ad,,79.87,101.33,20,132,256,10,8693322412037,DUMAN TAAHHÜT A.Ş.
+BOY-0071,"İç Cephe Plastik Boya Açık Mavi 7,5 L Antrasit",BOYA,Kova,,696.36,"941,70",20,0,47,50,8696931178820,COŞKUN HIRDAVAT A.Ş.
+TSS-0051,Klozet Kapağı Sarı,TESISAT,Ad,,"652,65",917.85,20,19,47,5,8696417749698,Aydın Mimarlık
+HRD-0067,Kontrplak 18 mm 125x250 Gümüş,Hırdavat,Ad,,"₺971,35","₺1.165,65",%20,0,0,,8694167550878,Doğan Yapı San. ve Tic. A.Ş.
+TSS-0052,PPR Dirsek Ø40 Siyah,tesisat,ADET,,"21,99","26,87",%20,98,194,20,8696980724146,Özdemir Seramik Tic. Ltd. Şti.
+BOY-0072,Dış Cephe Akrilik Boya Gri 15 L Siyah,Boya,KOVA,,"1.495,61",1730.66,20,14,362,25,8695444726481,Yusuf Kara - Kara Nalbur
+ELK-0031,"NYM Kablo 5x2,5 mm² (Eko)",Elektrik,Metre,1 makara = 100 m,"52,06","60,89",20,300,600,100,"8,60E+12",Kaya
+TSS-0053,PPR Boru Ø63 PN20 Sarı,Tesisat,MT,1 boy = 4 m,"207,26",sorulacak,20,1200,1000,25,8694335529354,Hüseyin Sarı
+ELK-0032,Sigorta Kutusu 12'li Siyah,Elektrik,Adet,,"313,14","447,45","0,20",142,385,,8696909154009,Kemal Kocabaş - Kocabaş Elektrik
+ELK-0033,Klemens 5'li Sarı,Elektrik,ad.,,"19,64 TL","₺25,40",20,211,83,50,8693004278524,Coşkun Mimarlık
+ELK-0034,Klemens 5'li Gümüş,ELEKTRIK,ad.,,"18,57","24,51","0,20",167,163,10,8691535423239,Kara Yapı Malzemeleri San. Tic. Ltd. Şti.
+BOY-0073,İç Cephe Silikonlu Boya Fildişi 15 L Pro,BOYA,Kova,,"1.748,75","2.167,72",%20,338,65,25,8697780858673,Doğan Yapı
+TSS-0054,PPR Te Ø25 Gümüş,TESISAT,adt,,"₺21,18",26.06,20,308,0,5,8690107728901,Duman
+ELK-0035,"NYM Kablo 3x1,5 mm² - İthal",Elektrik,MT,1 makara = 100 m,23.67,"₺28,61",%20,300,1200,5,8694731079590,Kara Yapı
+HRD-0068,Silikon Tabancası Pro,HIRDAVAT,Adet,,"76,44","108,39 TL",%20,272,250,20,8693706429712,Erkan
+ELK-0036,Klemens 5'li Antrasit,Elektrik,ADET,,18.74,"22,82",%20,161,102,50,8691088223676,Özkan Elektrik Tic. Ltd. Şti.
+SRM-0021,Seramik 20x50 Ahşap Desen - İthal,Seramik,M2,"1 kutu = 1,44 m²",309.21,"437,20",20,11,333,,8695953111907,Erkan
+TSS-0055,PPR Boru Ø63 PN20 Sarı Pro,TESISAT,MT,1 boy = 4 m,230.48,"285,11",%20,450,1000,50,8691686731245,Başaran Gayrimenkul San. Tic. Ltd. Şti.
+ELK-0037,"NYM Kablo 3x1,5 mm² (Eko)",Elektrik,mt,1 makara = 100 m,"18,62 TL","26,23",20,300,200,25,8691445092624,KARA NALBUR A.Ş.
+TSS-0056,PPR Dirsek Ø63 Yerli,Tesisat,Ad,,"47,52","62,68",%20,70,111,10,8698665961617,Kaya Nalbur
+ELK-0038,Klemens 5'li - İthal,elektrik,ADET,,"23,67","32,59",20,112,63,10,8695839144647,Coşkun Mimarlık
+TSS-0057,PVC Atık Su Borusu Ø125 2 m Antrasit,TESISAT,Adet,,"499,85",720.46,%20,162,-56,100,8696135138101,Erkan
+SRM-0022,Seramik 45x45 Parlak Beyaz Yerli,Seramik,m2,"1 kutu = 1,44 m²","356,37","452,79",%20,111,48,5,8692966380931,Recep
+HRD-0069,"Sunta Vidası 3,5x25 (200'lü) Gümüş",Hırdavat,KUTU,1 kutu = 200 adet,38.89,"₺45,71",%20,38,237,20,8695686107345,Kaplan Elektrik Tic. Ltd. Şti.
+,El Arabası Siyah,HIRDAVAT,Ad,,"3.102,19",4312.16,%20,273,32,100,8690812312839,Hüseyin Sarı - Sarı Tesisat
+BOY-0074,"Dış Cephe Akrilik Boya Bej 2,5 L Antrasit",Boya,KOVA,,"₺289,89","396,05",20,126,sayılacak,5,8697048780661,Doğan Yapı
+ELK-0039,LED Ampul 12W Gümüş,elektrik,adt,,"53,88 TL","72,89 TL",20,145,14,10,8697632033852,Duman
+BOY-0075,Astar Boya 15 L Siyah,Boya,kt,,610.31,428.48,20,69,189,10,8698836716091,HÜSEYIN SARI - SARI TESISAT
+HRD-0071,Zımpara Kağıdı No:80 Siyah,Hırdavat,Adet,,9.36,"10,98",%20,306,268,100,8696682900565,Uysal Hırdavat
+TSS-0058,PPR Boru Ø50 PN20 - İthal,Tesisat,mt,1 boy = 4 m,"108,39","134,66",%20,1200,1000,5,8699003746309,Yusuf
+HRD-0072,"Sunta Vidası 3,5x16 (200'lü) Gümüş",HIRDAVAT,KUTU,1 kutu = 200 adet,"18,21",24.63,20,1,27,20,8699133949649,Kaya
+BOY-0076,"İç Cephe Plastik Boya Bej 2,5 L - İthal",Boya,Kova,,"183,66","254,34",%20,206,55,,8698468658295,Hasan Doğan
+ELK-0040,Anahtar Tekli Beyaz - İthal,elektrik,ad.,,48.77,"69,56","0,20",294,57,20,8690147107643,YUSUF KARA - KARA NALBUR
+HRD-0073,Plastik Dübel 8 mm (100'lü) - İthal,hırdavat,pk,1 paket = 100 adet,"39,22 TL","53,05","0,20",98,141,10,8693829129124,Kılıç Yapı Market A.Ş.
+ELK-0041,"NYM Kablo 3x1,5 mm² - İthal Siyah",elektrik,MT,1 makara = 100 m,"27,16","38,68 KDV dahil",20,1200,1200,,8692264746095,Akbulut
+TSS-0059,PVC Atık Su Borusu Ø70 1 m Siyah,TESISAT,adt,,"149,19",185.44,%20,186,210,,8691737253672,Erdoğan Yapı Market A.Ş.
+HRD-0074,Şerit Metre 5 m Sarı,HIRDAVAT,Adet,,120.61,"₺146,67",%20,208,87,25,8692902370170,Yusuf Kara - Kara Nalbur
+BOY-0077,"Dış Cephe Akrilik Boya Beyaz 2,5 L Antrasit",Boya,KOVA,,"290,27","403,30",20,198,32,20,8696116978863,Şimşek Taahhüt
+BOY-0078,"Sentetik Yağlı Boya Siyah 0,75 L (Eko)",Boya,ad.,,238.74,"311,52","0,20",126,356,25,8695146528437,ASLAN HIRDAVAT SAN. TIC. LTD. ŞTI.
+HRD-0075,Baret (Eko),Hırdavat,Ad,,"146,87","208,72",%20,0,169,,8697257096454,ERDOĞAN ELEKTRIK SAN. VE TIC. A.Ş.
+BOY-0079,"İç Cephe Plastik Boya Gri 2,5 L Yerli",BOYA,KOVA,,238.64,296.41,%20,375,43,5,8699262930860,KARA NALBUR A.Ş.
+BOY-0080,"Dış Cephe Akrilik Boya Fildişi 2,5 L Yerli",BOYA,Kova,,"389,44","558,28","0,20",21,140,5,8690248845567,Karaca Boya Tic. Ltd. Şti.
+BOY-0081,"İç Cephe Silikonlu Boya Fildişi 7,5 L Yerli",Boya,Kova,,"781,62",951.91,20,309,60,100,8695077518873,Recep Yıldız
+BOY-0082,İç Cephe Silikonlu Boya Gri 15 L Antrasit,Boya,Kova,,"1.754,75",2428.97,%20,188,181,10,8694510109791,ÇETIN YAPI LTD. ŞTI.
+BOY-0083,"İç Cephe Silikonlu Boya Açık Mavi 2,5 L Gümüş",Boya,Kova,,"267,21","318,52 TL",20,141,173,100,8692999472856,Coşkun
+HRD-0076,Sunta Vidası 5x60 (200'lü) Gümüş,HIRDAVAT,Kutu,1 kutu = 200 adet,"108,21",127.65,"0,20",375,281,10,8697771451548,DUMAN ELEKTRIK LTD. ŞTI.
+BOY-0084,"Dış Cephe Silikonlu Boya Beyaz 2,5 L Siyah",Boya,KOVA,,"421,78","541,26",%20,9,127,5,8699838385179,Erdoğan
+BOY-0085,Dış Cephe Silikonlu Boya Kırık Beyaz 15 L (Eko),boya,Kova,,"1.698,93","2.327,72",20,219,41,,8690786333236,AKBULUT YAPI MALZEMELERI TIC. LTD. ŞTI.
+BOY-0086,"İç Cephe Silikonlu Boya Açık Mavi 2,5 L Pro",boya,KOVA,,"251,21","357,87","0,20",207,151,50,8699316517368,Süleyman Şahin - Şahin Hırdavat
+BOY-0087,"Antipas Gri 2,5 L Sarı",boya,ad.,,"493,05","694,34 + KDV","0,20",305,147,20,8699911963119,Coşkun
+BOY-0088,"İç Cephe Silikonlu Boya Kırık Beyaz 2,5 L Gümüş",Boya,Kova,,"333,13","438,39",%20,4,0,50,8697616660999,Recep Yıldız
+BOY-0089,Astar Boya 15 L Sarı,Boya,KUTU,,"910,93","1.288,08",%20,0,16,50,8697754686189,Başaran
+SRM-0023,Seramik 20x50 Parlak Beyaz - İthal,Seramik,metrekare,"1 kutu = 1,44 m²","418,89",603.2,"0,20",115,176,50,8697634970261,Kaya Nalbur Ltd. Şti.
+HRD-0077,Sunta Vidası 4x40 (200'lü) Gümüş,Hırdavat,KUTU,1 kutu = 200 adet,"₺59,28",81.68,%20,0,269,,8696522914790,Yusuf
+BOY-0090,"İç Cephe Silikonlu Boya Kırık Beyaz 2,5 L Antrasit",Boya,Kova,,"349,34","411,58",20,yok,294,10,8697867189461,KARA YAPI MALZEMELERI SAN. TIC. LTD. ŞTI.
+ELK-0042,Sigorta Kutusu 12'li Siyah Sarı,Elektrik,Ad,,"₺309,49","366,94","0,20",368,91,10,8693817585734,Coşkun Mimarlık Ltd. Şti.
+TSS-0060,"Küresel Vana 1"" Pro",Tesisat,adt,,"245,31","312,76",%20,"7,25",54,50,8695325421078,KEMAL KOCABAŞ - KOCABAŞ ELEKTRIK
+BOY-0091,"İç Cephe Plastik Boya Açık Mavi 2,5 L Yerli",boya,KOVA,,220.04,304.51,%20,126,354,25,8693154868446,Duman
+BOY-0092,İç Cephe Plastik Boya Bej 15 L Yerli,boya,KOVA,,"931,58 TL",1209.68,"0,20",326,14,5,8697111190908,Şimşek Taahhüt San. Tic. Ltd. Şti.
+HRD-0078,Çivi 10 cm (1 kg) - İthal,HIRDAVAT,ADET,,"66,87","81,86","0,20",368,0,10,8691879960506,Erkan
+HRD-0079,Beton Matkap Ucu 5 mm Yerli,Hırdavat,Ad,,"32,78",42.85,20,45,230,100,8697128969788,KARACA BOYA TIC. LTD. ŞTI.
+ELK-0043,"NYA Kablo 1,5 mm² Sarı",Elektrik,Metre,1 rulo = 100 m,"6,61","7,99",20,0,600,100,8696598859179,KESKIN NALBUR LTD. ŞTI.
+HRD-0080,Şerit Metre 5 m Sarı - İthal,hırdavat,Adet,,"110,39",142.53,%20,113,297,25,"8,60E+12",KESKIN NALBUR LTD. ŞTI.
+BOY-0093,Dış Cephe Akrilik Boya Açık Mavi 15 L (Eko),Boya,KOVA,,"1.529,21","2.056,65 TL",20,381,353,25,8695027797389,Akbulut Yapı
+TSS-0061,Gömme Rezervuar Pro,Tesisat,Adet,,"3.917,59",4786.62,20,311,137,25,8697107738343,Keskin Nalbur Ltd. Şti.
+HRD-0081,OSB 11 mm 122x244 Sarı,Hırdavat,ADET,,"669,13","843,73",%20,394,327,25,8694250134114,ASLAN HIRDAVAT SAN. TIC. LTD. ŞTI.
+HRD-0082,OSB 11 mm 122x244 - İthal,hırdavat,Ad,,812.16,1156.85,%20,164,23,5,8695592157786,Özkan Elektrik
+BOY-0094,Dış Cephe Akrilik Boya Beyaz 15 L Siyah,Boya,KOVA,,"1.985,42","2.849,35",20,224,396,,8697316147363,Karakaya
+SRM-0024,Seramik 20x50 Ahşap Desen - İthal (Eko),Seramik,m²,"1 kutu = 1,44 m²","247,60","310,40",20,0,146,50,8698256060538,ASLAN HIRDAVAT SAN. TIC. LTD. ŞTI.
+HRD-0083,Baret (Eko) Gümüş,hırdavat,ad.,,"₺169,00",213.76,20,294,99,25,8695101797434,Keskin Nalbur Ltd. Şti.
+HRD-0084,Sunta Vidası 6x100 (200'lü) - İthal,Hırdavat,KUTU,1 kutu = 200 adet,"175,29 TL","236,23",20,243,94,100,8698177427946,KARACA BOYA TIC. LTD. ŞTI.
+ELK-0044,Klemens 5'li - İthal Pro,Elektrik,Ad,,"24,36","29,16",%20,144,227,100,8696680172537,Keskin
+HRD-0085,Sunta Vidası 5x60 (200'lü) Gümüş - İthal,HIRDAVAT,kt,1 kutu = 200 adet,"120,93","₺90,83",20,372,12,50,8690335123028,KARA NALBUR A.Ş.
+TSS-0062,PVC Atık Su Borusu Ø100 2 m (Eko),TESISAT,ADET,,468.61,"548,61",20,233,375,5,"8,60E+12",Akbulut Yapı
+SRM-0025,Seramik 30x60 Mat Gri - İthal,seramik,m²,"1 kutu = 1,44 m²",403.28,481.56,%20,236,218,5,8699727684345,Şimşek
+BOY-0095,İç Cephe Silikonlu Boya Gri 15 L (Eko),boya,KOVA,,1858.53,"2.648,76",20,0,151,100,8693107171791,Duman Taahhüt
+ELK-0045,Sıva Altı Kasa Sarı,Elektrik,adt,,"4,21","5,73",%20,201,330,100,8694633790036,KAPLAN ELEKTRIK TIC. LTD. ŞTI.
+TSS-0063,Batarya Lavabo (Eko),Tesisat,ADET,,789.63,1137.58,20,44,102,5,8698939498306,Yusuf Kara - Kara Nalbur
+ELK-0046,Klemens 5'li - İthal Pro Siyah,Elektrik,ad.,,"20,08","23,66","0,20",251,316,100,8690014264936,Çelik
+HRD-0086,Çelik Dübel M10 Gümüş,Hırdavat,adt,,"25,01",35.32,"0,20",287,38,5,8692350891357,Coşkun Mimarlık
+ELK-0047,Klemens 5'li - İthal Sarı,elektrik,Adet,,"21,79","₺27,24",%20,48,12,20,8698768720708,HÜSEYIN SARI - SARI TESISAT
+TSS-0064,PPR Boru Ø63 PN20 Sarı Pro Gümüş,tesisat,m,1 boy = 4 m,"229,36 TL",277.46,20,100,600,20,8699620775829,Duman Elektrik Ltd. Şti.
+BOY-0096,"İç Cephe Silikonlu Boya Açık Mavi 2,5 L Pro (Eko)",Boya,Kova,,"252,38","364,84","0,20",271,209,10,8690464218442,Recep Yıldız
+TSS-0065,PPR Dirsek Ø20 Siyah,Tesisat,ad.,,"11,49","15,67",%20,330,0,,8691016058974,Coşkun Mimarlık Ltd. Şti.
+TSS-0066,Batarya Lavabo (Eko) Siyah,Tesisat,Ad,,808.96,"1.072,12",20,267,81,20,8698402695089,ERKAN KARA - KARA ELEKTRIK
+TSS-0067,Teflon Bant Antrasit,Tesisat,Adet,,"9,70","13,80 TL","0,20",331,148,20,8693357296381,ASLAN HIRDAVAT SAN. TIC. LTD. ŞTI.
+BOY-0097,"Sentetik Yağlı Boya Beyaz 2,5 L - İthal",BOYA,ad.,,755.08,"878,16 TL",20,343,197,50,8692312188761,Coşkun
+HRD-0087,Silikon Tabancası Pro Yerli,Hırdavat,Ad,,67.04,"92,39",20,379,383,,8695497440679,KARACA BOYA TIC. LTD. ŞTI.
+TSS-0068,PPR Boru Ø20 PN20 Siyah,tesisat,m,1 boy = 4 m,"42,17","57,82",%20,100,100,20,8692490186450,Aslan
+HRD-0044,İç Cephe Silikonlu Boya Gri 15 L Antrasit (Eko),Boya,Kova,,"1.453,82 TL",2041.14,%20,78,218,20,8697125907554,AYDIN MIMARLIK TIC. LTD. ŞTI.
+ELK-0048,LED Ampul 12W Siyah,Elektrik,Ad,,"₺44,39","59,97",20,354,0,,8699099799272,YUSUF KARA - KARA NALBUR
+HRD-0088,Çivi 10 cm (1 kg) Antrasit,HIRDAVAT,ADET,,76.55,"92,18","0,20",38,279,50,8691721116686,Erkan Kara - Kara Elektrik
+HRD-0089,Mala Sarı,Hırdavat,Adet,,132.08,159.64,20,234,274,5,8692991601926,Duman
+BOY-0099,Dış Cephe Akrilik Boya Beyaz 15 L Siyah - İthal,Boya,KOVA,,"1.868,07",2708.63,%20,0,275,20,8692350972490,Duman Taahhüt
+SRM-0026,Seramik 60x60 Parlak Beyaz Siyah,SERAMIK,metrekare,"1 kutu = 1,44 m²","₺463,02","592,74 TL",20,310,270,5,8690355521576,Başaran Gayrimenkul
+BOY-0100,İç Cephe Plastik Boya Krem 15 L Pro,Boya,KOVA,,"1.051,68","1.430,49 TL","0,20",325,262,5,8691613325349,Akbulut Yapı Malzemeleri Tic. Ltd. Şti.
+HRD-0090,Metal Matkap Ucu 12 mm Antrasit,Hırdavat,ad.,,"56,93","77,98",%20,197,171,20,8694782208987,KAPLAN ELEKTRIK TIC. LTD. ŞTI.
+ELK-0049,Spiral Boru 16 mm (Eko),Elektrik,Ad,,"₺4,45",5.84,"0,20",212,201,50,8696282996401,KILIÇ YAPI MARKET A.Ş.
+HRD-0091,Plastik Dübel 8 mm (100'lü) - İthal Gümüş,hırdavat,PAKET,1 paket = 100 adet,"49,78 TL","66,16 TL",%20,392,244,20,8696106857680,Keskin Nalbur Ltd. Şti.
+BOY-0101,İç Cephe Plastik Boya Açık Mavi 15 L Sarı,Boya,Kova,,"1.167,70 TL","1.391,20 TL",20,328,289,5,8691926796287,Recep Yıldız - Yıldız Nalbur
+BOY-0102,"İç Cephe Plastik Boya Açık Mavi 2,5 L Sarı",Boya,KOVA,,"202,40","₺273,62",20,246,394,25,8693968097827,Çelik Tesisat
+TSS-0069,PPR Boru Ø50 PN20 Gümüş,TESISAT,Metre,1 boy = 4 m,138.31,"193,10",%20,200,450,50,8691380646142,DOĞAN YAPI SAN. VE TIC. A.Ş.
+BOY-0103,"Sentetik Yağlı Boya Beyaz 2,5 L - İthal Pro",boya,Ad,,"858,23","1.224,74 TL",%20,0,224,10,"8,60E+12",Coşkun
+TSS-0070,Teflon Bant Antrasit Yerli,Tesisat,ADET,,"7,78","10,72",%20,199,216,,8694869649061,DOĞAN YAPI SAN. VE TIC. A.Ş.
+SRM-0027,Seramik 45x45 Mat Gri Yerli,seramik,metrekare,"1 kutu = 1,44 m²","372,49 TL",488.6,20,97,373,100,8692526291066,Erkan
+ELK-0050,LED Panel 60x60 Pro,Elektrik,ADET,,541.48,"735,03",20,228,51,50,8690223033170,Recep Yıldız
+BOY-0104,Dış Cephe Akrilik Boya Beyaz 15 L Yerli,Boya,Kova,,1982.93,"2.780,19 TL",%20,160,255,25,8696756105087,Recep Yıldız - Yıldız Nalbur
+BOY-0105,"Sentetik Yağlı Boya Beyaz 2,5 L - İthal Pro Siyah",boya,Adet,,845.97,1101.89,%20,0,391,25,8699950863463,Özkan Elektrik
+HRD-0092,Sunta Vidası 5x60 (200'lü) Gümüş (Eko),Hırdavat,Kutu,1 kutu = 200 adet,"120,91",162.8,"0,20",305,292,5,8696289454942,Coşkun Hırdavat
+SRM-0028,Seramik 60x60 Parlak Beyaz Siyah Siyah,Seramik,m2,"1 kutu = 1,44 m²","493,49","₺590,73","0,20",123,185,100,8697819026974,Erdoğan Elektrik San. ve Tic. A.Ş.
+ELK-0051,"NYA Kablo 2,5 mm² Sarı",elektrik,MT,1 rulo = 100 m,"12,03 TL","₺15,81","0,20",600,450,100,8691146630392,RECEP YILDIZ - YILDIZ NALBUR
+HRD-0093,Metal Matkap Ucu 8 mm - İthal,HIRDAVAT,Ad,,"₺41,11",59.4,20,260,259,20,8695468652483,Kılıç Yapı
+BOY-0106,Boya Rulosu 25 cm - İthal,Boya,adt,,93.07,"₺129,73",20,371,71,5,8694572900466,Süleyman Şahin - Şahin Hırdavat
+TSS-0071,PPR Dirsek Ø50 (Eko),Tesisat,ADET,,"25,00","29,47",20,300,138,,8695745035343,Hüseyin Sarı
+BOY-0107,İç Cephe Silikonlu Boya Gri 15 L (Eko) (Eko),BOYA,KOVA,,1620.33,"₺2.030,04",20,370,0,100,8690779925400,ÖZKAN ELEKTRIK TIC. LTD. ŞTI.
+HRD-0094,Beton Matkap Ucu 4 mm (Eko),hırdavat,adt,,32.31,"37,93 TL",20,198,59,50,8696075511477,Başaran
+TSS-0072,PVC Atık Su Borusu Ø70 2 m (Eko),Tesisat,Ad,,342.88,"477,57",20,233,83,20,8691973126495,Keskin Nalbur
+TSS-0073,PPR Te Ø40 Yerli,tesisat,ADET,,"30,17","35,23","0,20",251,0,25,8691731507153,Coşkun Hırdavat A.Ş.
+HRD-0095,Silikon Beyaz 280 ml Yerli,HIRDAVAT,ADET,,71.87,-,20,376,193,100,8699051464026,KAYA NALBUR LTD. ŞTI.
+ELK-0052,LED Ampul 12W Gümüş Antrasit,Elektrik,Adet,,60.87,"76,18",%20,381,94,5,8690134362086,Aydın Mimarlık
+HRD-0096,Zımpara Kağıdı No:80 Siyah - İthal,Hırdavat,adt,,"11,63","14,27",20,-3,258,100,8698371482895,Akbulut
+HRD-0097,Silikon Tabancası Antrasit,Hırdavat,Adet,,"79,05","110,17 TL",%20,168,106,,8696223522676,Aslan
+TSS-0074,Batarya Eviye - İthal,TESISAT,Adet,,1029.47,"1.346,17 TL","0,20",275,301,100,8697958356604,BAŞARAN GAYRIMENKUL SAN. TIC. LTD. ŞTI.
+BOY-0108,Tiner Selülozik 1 L Sarı,Boya,kt,,"134,35","179,34",%20,281,63,100,8695026335285,Hüseyin
+HRD-0098,Beton Matkap Ucu 12 mm - İthal,Hırdavat,ad.,,"98,34 TL","141,83 TL",%20,67,288,20,8693449409958,Duman Taahhüt
+SRM-0029,Seramik 20x50 Parlak Beyaz - İthal Sarı,Seramik,M2,"1 kutu = 1,44 m²","508,24","694,32",20,192,86,20,8699222361475,Kara
+ELK-0053,LED Panel 60x60 Pro Antrasit,Elektrik,Ad,,"620,02","887,78",%20,149,38,10,8695821139323,Kaplan
+TSS-0075,PPR Boru Ø40 PN20 Sarı,tesisat,MT,1 boy = 4 m,"111,78 TL","₺146,51",20,300,1000,10,8694003773805,Karaca Boya
+HRD-0099,Plastik Dübel 8 mm (100'lü) - İthal Yerli,hırdavat,Paket,1 paket = 100 adet,"₺47,63","₺58,18",20,230,357,25,8697322107702,ÖZKAN ELEKTRIK TIC. LTD. ŞTI.
+BOY-0109,"İç Cephe Plastik Boya Krem 2,5 L Yerli",boya,Kova,,"225,06",268.08,"0,20",10,250,,8695745035343,Çelik Elektrik A.Ş.
+HRD-0100,Şerit Metre 5 m Gümüş,HIRDAVAT,Ad,,119.94,"144,05 (kdv hariç)",%20,361,0,,8697253039615,Duman Elektrik Ltd. Şti.
+HRD-0101,"Sunta Vidası 3,5x16 (200'lü) Gümüş Sarı",HIRDAVAT,Kutu,1 kutu = 200 adet,"21,77","₺26,99","0,20",335,230,5,8697458939451,KARACA BOYA TIC. LTD. ŞTI.
+HRD-0063,PPR Dirsek Ø25 - İthal,TESISAT,Adet,,"12,92","16,38",20,34,351,5,8697225653924,Doğan
+HRD-0102,"Sunta Vidası 3,5x35 (200'lü) Gümüş",Hırdavat,Kutu,1 kutu = 200 adet,36.92,"₺47,65",%20,119,85,10,8695778902995,Recep Yıldız - Yıldız Nalbur
+BOY-0110,İç Cephe Silikonlu Boya Gri 15 L (Eko) Siyah,Boya,KOVA,,2213.07,"3.170,69",20,96,128,,"8,60E+12",Karaca Boya Tic. Ltd. Şti.
+HRD-0103,Poliüretan Köpük 750 ml Siyah,HIRDAVAT,ad.,,"127,08",170.02,"0,20",379,149,25,8699181175908,KAYA NALBUR LTD. ŞTI.
+TSS-0077,PPR Dirsek Ø20 Siyah Gümüş,Tesisat,Adet,,14.59,"17,21",20,244,205,,8692381893597,Karaca
+BOY-0111,"İç Cephe Plastik Boya Açık Mavi 2,5 L Sarı Sarı",Boya,KOVA,,"185,26 TL",244.61,"0,20",195,216,100,8696207239552,Hüseyin
+BOY-0035,PVC Dirsek Ø70 87° (Eko),Tesisat,adt,,"35,40","49,93",20,240,256,,8697114707394,Karaca
+BOY-0112,İç Cephe Silikonlu Boya Gri 15 L Antrasit - İthal,BOYA,KOVA,,"2.041,08","2.400,83",%20,358,51,,8696853771512,Coşkun
+HRD-0104,OSB 11 mm 122x244 Sarı Pro,Hırdavat,Adet,,"538,20","759,19 TL",%20,259,170,100,8695711437911,Kemal
+TSS-0079,PPR Boru Ø50 PN20 Gümüş Siyah,TESISAT,mt,1 boy = 4 m,"151,67","216,26","0,20",100,300,,8698739229049,Erdoğan
+HRD-0105,Sunta Vidası 5x70 (200'lü) - İthal,HIRDAVAT,Kutu,1 kutu = 200 adet,"157,62","225,28",20,213,27,25,8694469433800,Duman Elektrik
+BOY-0113,Dış Cephe Silikonlu Boya Fildişi 15 L - İthal,Boya,Kova,,"1.619,15","1.981,62 TL","0,20",56,63,5,8699436104691,Çetin Yapı
+HRD-0106,Sunta Vidası 5x60 (200'lü) Gümüş - İthal Yerli,Hırdavat,KUTU,1 kutu = 200 adet,102.54,"139,84",%20,0,235,100,8695829731758,Kemal Kocabaş - Kocabaş Elektrik
+,Zımpara Kağıdı No:80 Siyah Sarı,Hırdavat,ADET,,10.17,"12,93",%20,105,229,,8699648722164,Karakaya Tesisat
+ELK-0054,Klemens 5'li - İthal Pro Pro,Elektrik,ad.,,"26,21",37.56,20,342,0,10,8696456180933,Karakaya Tesisat
+HRD-0108,Sunta Vidası 5x60 (200'lü) Gümüş (Eko) Gümüş,Hırdavat,Kutu,1 kutu = 200 adet,"150,09","178,96","0,20",208,103,20,8690819813995,Çelik Tesisat Tic. Ltd. Şti.
+TSS-0080,"PVC Atık Su Borusu Ø100 0,5 m Gümüş",tesisat,adt,,"₺91,40","109,64",20,305,207,20,8698415598841,Özkan Elektrik
+TSS-0081,PVC Atık Su Borusu Ø50 2 m Sarı,Tesisat,ad.,,"171,58","₺238,06","0,20",0,318,,8691391284913,Keskin
+ELK-0055,Sıva Altı Kasa Sarı (Eko),ELEKTRIK,ADET,,"5,37",7.71,20,217,362,50,8690806624580,Şimşek Taahhüt San. Tic. Ltd. Şti.
+SRM-0030,Seramik 60x60 Ahşap Desen Gümüş,Seramik,m2,"1 kutu = 1,44 m²",429.71,"536,52 TL",20,74,177,5,8697035630283,Özkan Elektrik Tic. Ltd. Şti.
+TSS-0082,Batarya Eviye Sarı,Tesisat,Adet,,"1.337,79 TL",1841.08,%20,128,122,50,8699466260053,Özdemir Seramik Tic. Ltd. Şti.
+BOY-0114,"İç Cephe Silikonlu Boya Fildişi 7,5 L Yerli - İthal",Boya,KOVA,,"991,79","1.228,10",20,56,193,50,8692819734034,Recep Yıldız - Yıldız Nalbur
+BOY-0115,"Sentetik Yağlı Boya Beyaz 2,5 L - İthal Yerli",boya,ad.,,"856,34 TL",1079,20,15,230,25,8690276432128,Aydın
+BOY-0116,"Dış Cephe Akrilik Boya Açık Mavi 2,5 L Siyah",Boya,Kova,,375.31,467.96,"0,20",217,37,,8697036468762,Özdemir Seramik
+BOY-0117,Tiner Sentetik 1 L Pro,Boya,Kutu,,145.27,"167,93",20,46,310,,8698174393213,Duman Taahhüt
+ELK-0056,Kablo Kanalı 16x16 Yerli,Elektrik,ADET,,"23,22","30,63",20,23,1,100,8697841714641,Kara Nalbur
+ELK-0031,Kesme Taşı 230 mm Sarı,hırdavat,Ad,,52.31,"64,57","0,20",7,11,100,8695081577378,Erdoğan
+TSS-0083,"Küresel Vana 1/2"" Pro",tesisat,Adet,,131.11,169.46,%20,87,267,25,8693849414491,Özdemir Seramik
+BOY-0118,"İç Cephe Plastik Boya Açık Mavi 2,5 L Gümüş",Boya,KOVA,,"219,01",312.52,20,256,8,5,8699942841653,Şimşek Taahhüt San. Tic. Ltd. Şti.
+TSS-0084,PPR Te Ø50 Gümüş,Tesisat,ad.,,"33,61","41,75",20,0,24,25,8693544105793,Aydın
+HRD-0110,Kazma Gümüş,Hırdavat,Adet,,293.27,"383,07",20,172,270,5,8695579554058,Coşkun Hırdavat A.Ş.
+BOY-0119,İç Cephe Silikonlu Boya Fildişi 15 L Pro Gümüş,Boya,Kova,,"1.681,51",2122.27,20,131,366,20,8699393094691,Coşkun Mimarlık Ltd. Şti.
+TSS-0085,PPR Boru Ø50 PN20 Gümüş Pro,Tesisat,MT,1 boy = 4 m,158.42,225.37,%20,100,1000,25,"8,60E+12",Kara
+BOY-0120,İç Cephe Silikonlu Boya Fildişi 15 L Pro Gümüş Gümüş,Boya,Kova,,1984.4,"2.567,64 TL",%18,300,236,5,8691387488615,Kara
+BOY-0121,"İç Cephe Silikonlu Boya Beyaz 7,5 L Siyah",BOYA,KOVA,,"898,07 TL","1.235,19",20,5,0,,8691706073914,Özkan Elektrik Tic. Ltd. Şti.
+BOY-0122,"Dış Cephe Akrilik Boya Gri 2,5 L Siyah",BOYA,Kova,,"259,05 TL",223.9,"0,20",393,256,,8699317688265,Erdoğan
+BOY-0123,Dış Cephe Akrilik Boya Açık Mavi 15 L (Eko) Yerli,boya,KOVA,,"1.748,74 TL","2.469,03",20,173,324,50,8695288172871,ASLAN HIRDAVAT SAN. TIC. LTD. ŞTI.
+ELK-0057,LED Panel 60x60 Pro Antrasit (Eko),Elektrik,adt,,760.9,"938,75",20,69,213,25,8693724086072,Kılıç Yapı
+TSS-0086,"PVC Atık Su Borusu Ø100 0,5 m Siyah",tesisat,adt,,"85,61",121.66,%20,378,213,25,8694507375109,DUMAN TAAHHÜT A.Ş.
+HRD-0111,"Sunta Vidası 3,5x16 (200'lü) Yerli",HIRDAVAT,Kutu,1 kutu = 200 adet,"22,66","26,09 TL",%20,47,363,,8691020462224,Özkan
+HRD-0112,Sunta Vidası 5x60 (200'lü) Gümüş - İthal Yerli Gümüş,Hırdavat,kt,1 kutu = 200 adet,"132,96",175.57,"0,20",0,103,20,8691279781377,Aslan
+BOY-0124,"Dış Cephe Silikonlu Boya Somon 7,5 L (Eko)",Boya,Kova,,"1.263,97","1.535,91","0,20",97,390,5,8696772290200,Erkan
+ELK-0058,NYM Kablo 5x4 mm² Sarı,Elektrik,mt,1 makara = 100 m,"79,91",100.39,%20,450,300,10,8696525884793,ŞIMŞEK TAAHHÜT SAN. TIC. LTD. ŞTI.
+HRD-0113,Sunta Vidası 5x60 (200'lü) Gümüş Yerli,Hırdavat,KUTU,1 kutu = 200 adet,93.95,"114,28","0,20",242,272,5,8691481397653,ÇETIN YAPI LTD. ŞTI.
+BOY-0125,İç Cephe Silikonlu Boya Açık Mavi 15 L (Eko),BOYA,KOVA,,"1.683,43","2.355,31",%18,58,41,25,8690466571439,Çetin Yapı Ltd. Şti.
+ELK-0059,"NYM Kablo 3x1,5 mm² (Eko) Antrasit",Elektrik,Metre,1 makara = 100 m,15.59,"19,83",20,300,200,50,8693431053879,Çelik
+ELK-0060,"NYM Kablo 3x1,5 mm² Siyah",Elektrik,mt,1 makara = 100 m,"22,97",27.66,20,1200,600,,8693593593114,Doğan
+BOY-0126,"Sentetik Yağlı Boya Siyah 0,75 L Gümüş",BOYA,Adet,,"191,49","247,90",%20,34,284,5,8693596446455,Akbulut
+HRD-0114,Metal Matkap Ucu 12 mm Yerli,HIRDAVAT,Adet,,"78,68","100,26",%20,31,381,5,8694317946339,Keskin Nalbur Ltd. Şti.
+HRD-0115,Su Terazisi 60 cm Sarı,Hırdavat,adt,,"184,03","246,47",20,129,0,10,8698371482895,Yusuf Kara - Kara Nalbur
+HRD-0116,Çivi 5 cm (1 kg) Sarı,Hırdavat,Adet,,63.18,"80,59",20,356,340,25,8692657874510,Kemal
+BOY-0127,İç Cephe Silikonlu Boya Gri 15 L Antrasit - İthal - İthal,Boya,KOVA,,2354.74,"3.287,53",20,2,318,5,8696923177374,Süleyman Şahin
+TSS-0087,"Küresel Vana 1"" Pro Siyah",Tesisat,Adet,,"282,87",401.87,%20,311,4,100,8697418208719,Recep Yıldız - Yıldız Nalbur
+HRD-0117,Metal Matkap Ucu 12 mm Yerli Yerli,Hırdavat,adt,,"80,25",103.98,"0,20",175,166,25,8695687592782,Hüseyin Sarı - Sarı Tesisat
+BOY-0128,İç Cephe Silikonlu Boya Gri 15 L Antrasit - İthal - İthal Gümüş,BOYA,KOVA,,"2.227,26","₺3.112,03","0,20",134,78,50,8693683842313,Coşkun
+HRD-0118,Plastik Dübel 8 mm (100'lü) - İthal Gümüş Gümüş,HIRDAVAT,Paket,1 paket = 100 adet,"52,98",66,20,0,356,5,8698689503503,Erdoğan
+TSS-0088,Batarya Eviye Sarı Yerli,Tesisat,Adet,,"1.571,26",1971,%20,224,128,25,8691329820107,Özkan Elektrik Tic. Ltd. Şti.
+ELK-0061,Sigorta 16A - İthal,Elektrik,ADET,,"78,01","95,86 TL",%20,0,353,10,"8,60E+12",UYSAL HIRDAVAT SAN. TIC. LTD. ŞTI.
+BOY-0129,"İç Cephe Plastik Boya Krem 7,5 L - İthal",Boya,Kova,,"557,12",724.98,20,342,335,100,8696150721937,KARA YAPI MALZEMELERI SAN. TIC. LTD. ŞTI.
+HRD-0119,Sunta Vidası 6x80 (200'lü) Sarı,hırdavat,KUTU,1 kutu = 200 adet,"174,23 TL","229,74",20,179,190,25,8695914668228,HASAN DOĞAN - DOĞAN NALBUR
+TSS-0089,PPR Dirsek Ø63 - İthal,Tesisat,ADET,,"30,33","38,20",20,0,327,25,8692600037214,KARA NALBUR A.Ş.
+ELK-0062,NYM Kablo 3x6 mm² Pro,Elektrik,Metre,1 makara = 100 m,"91,33",119.54,%20,0,600,50,8695515237687,Karaca
+ELK-0063,NYM Kablo 5x4 mm² - İthal,Elektrik,mt,1 makara = 100 m,"101,91 TL","130,54",%20,100,100,100,8690414636210,Şimşek Taahhüt
+HRD-0120,Silikon Beyaz 280 ml Sarı,Hırdavat,ad.,,"79,50 TL","101,83",%20,0,173,,8693454270055,KARAKAYA TESISAT LTD. ŞTI.
+SRM-0031,Seramik 20x50 Ahşap Desen - İthal (Eko) Yerli,seramik,metrekare,"1 kutu = 1,44 m²","199,71","278,54",20,200,152,20,8694566286538,Kılıç Yapı
+BOY-0130,"İç Cephe Plastik Boya Açık Mavi 7,5 L Pro",BOYA,Kova,,662.68,"864,48","0,20",0,205,5,8691953410200,Hüseyin
+ELK-0064,"NYM Kablo 3x1,5 mm² Siyah Pro",Elektrik,m,1 makara = 100 m,"₺19,50","28,16",%20,450,100,100,8697496882504,KEMAL KOCABAŞ - KOCABAŞ ELEKTRIK
+HRD-0121,Mutfak Tezgahı Granit (mt) Gümüş,Hırdavat,adt,,"₺3.341,88","4.700,70",10,266,0,25,8691229619863,Recep

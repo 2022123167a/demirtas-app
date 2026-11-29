@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YapıPro ERP — 1080x1080 Sosyal Medya Tasarımları ve 5 Slaytlık LinkedIn Carousel</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            background: #e5e7eb;
+            color: #111827;
+            padding: 32px;
+        }
+        .toolbar {
+            max-width: 1120px;
+            margin: 0 auto 28px;
+            background: #fff;
+            padding: 16px 24px;
+            border-radius: 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+        .btn-print {
+            background: #1a3c6e;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        .section-heading {
+            max-width: 1120px;
+            margin: 40px auto 20px;
+            font-size: 22px;
+            font-weight: 800;
+            color: #122c52;
+            border-left: 6px solid #e8601c;
+            padding-left: 14px;
+        }
+        .grid-wrapper {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 40px;
+        }
+        /* Tam 1080x1080 px sosyal medya tuvali */
+        .post-1080 {
+            width: 1080px;
+            height: 1080px;
+            padding: 76px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            position: relative;
+            overflow: hidden;
+            border-radius: 0;
+            box-shadow: 0 18px 40px rgba(0,0,0,0.18);
+            page-break-after: always;
+        }
+        .brand-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 26px;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+        }
+        .tag-badge {
+            display: inline-block;
+            padding: 10px 22px;
+            border-radius: 999px;
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 24px;
+        }
+        .post-title {
+            font-size: 64px;
+            font-weight: 900;
+            line-height: 1.12;
+            margin-bottom: 28px;
+        }
+        .post-desc {
+            font-size: 32px;
+            line-height: 1.45;
+            opacity: 0.92;
+        }
+        .visual-box {
+            background: rgba(255,255,255,0.12);
+            border: 2px solid rgba(255,255,255,0.22);
+            border-radius: 24px;
+            padding: 36px;
+            margin-top: 32px;
+            font-size: 28px;
+        }
+        .post-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 24px;
+            font-weight: 600;
+            border-top: 2px solid rgba(255,255,255,0.2);
+            padding-top: 28px;
+        }
+        .cta-chip {
+            background: #e8601c;
+            color: #fff;
+            padding: 14px 28px;
+            border-radius: 12px;
+            font-weight: 800;
+        }
+
+        /* Tema Renkleri */
+        .theme-navy   { background: linear-gradient(135deg, #0f2547 0%, #1f5399 100%); color: #fff; }
+        .theme-orange { background: linear-gradient(135deg, #c2410c 0%, #ea580c 100%); color: #fff; }
+        .theme-dark   { background: linear-gradient(135deg, #111827 0%, #1e293b 100%); color: #fff; }
+        .theme-green  { background: linear-gradient(135deg, #064e3b 0%, #059669 100%); color: #fff; }
+        .theme-light  { background: #ffffff; color: #122c52; border: 14px solid #122c52; }
+        .theme-light .post-footer { border-top-color: #e5e7eb; }
+        .theme-light .visual-box { background: #f3f6fc; border-color: #cbd5e1; color: #122c52; }
+
+        @media print {
+            body { padding: 0; background: #fff; }
+            .toolbar, .section-heading { display: none !important; }
+            .post-1080 { box-shadow: none; }
+            @page { size: 1080px 1080px; margin: 0; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="toolbar">
+    <div>
+        <strong>YapıPro ERP — Sosyal Medya Görsel Stüdyosu (1080×1080 px)</strong>
+        <div style="font-size:13px;color:#6b7280;">Her kart tam 1080×1080 px boyutundadır. Ekran görüntüsü alabilir veya PDF olarak yazdırabilirsiniz.</div>
+    </div>
+    <button class="btn-print" onclick="window.print()"><i class="bi bi-printer me-1"></i> PDF Olarak Yazdır</button>
+</div>
+
+<h2 class="section-heading">Bölüm 1: 5 Adet Hazır Sosyal Medya Görseli (1080×1080 px)</h2>
+
+<div class="grid-wrapper">
+
+    <!-- GÖRSEL 1: Çimento / Demir Birim Dönüşümü -->
+    <div class="post-1080 theme-navy">
+        <div class="brand-pill"><i class="bi bi-bricks" style="color:#fbbf24;"></i> YapıPro ERP</div>
+        <div>
+            <span class="tag-badge" style="background:#fbbf24;color:#111827;">BİRİM DÖNÜŞÜMÜ</span>
+            <h1 class="post-title">Torba Alıp Kilo Satarken Hesaplar Karışmasın!</h1>
+            <p class="post-desc">Çimento, demir ve seramikte otomatik birim çevrimiyle depo sayım hatalarını sıfırlayın.</p>
+            <div class="visual-box">
+                <div><i class="bi bi-check-circle-fill" style="color:#4ade80;"></i> &nbsp;<strong>1 Torba Çimento</strong> = 50 KG</div>
+                <div style="margin-top:14px;"><i class="bi bi-check-circle-fill" style="color:#4ade80;"></i> &nbsp;<strong>1 Ton İnşaat Demiri</strong> = 1.000 KG</div>
+                <div style="margin-top:14px;"><i class="bi bi-check-circle-fill" style="color:#4ade80;"></i> &nbsp;<strong>1 Kutu Seramik</strong> = 1,44 m²</div>
+            </div>
+        </div>
+        <div class="post-footer">
+            <span>yapiproerp.com • Sivas &amp; Bölge Toptancıları</span>
+            <span class="cta-chip">14 Gün Ücretsiz Dene</span>
+        </div>
+    </div>
+
+    <!-- GÖRSEL 2: İnternetsiz Saha Satış -->
+    <div class="post-1080 theme-dark">
+        <div class="brand-pill"><i class="bi bi-phone-fill" style="color:#38bdf8;"></i> YapıPro Saha Satış</div>
+        <div>
+            <span class="tag-badge" style="background:#38bdf8;color:#0f172a;">ÇEVRİMDIŞI MOBİL</span>
+            <h1 class="post-title">Şantiyede İnternet Çekmese Bile Sipariş Durmaz!</h1>
+            <p class="post-desc">Plasiyerleriniz internet yokken bile müşteri bakiyesini görür, çevrimdışı sipariş alır.</p>
+            <div class="visual-box">
+                <div><i class="bi bi-wifi-off" style="color:#fbbf24;"></i> &nbsp;<strong>İnternetsiz Kayıt:</strong> Sipariş cihazda güvenle saklanır</div>
+                <div style="margin-top:14px;"><i class="bi bi-fingerprint" style="color:#38bdf8;"></i> &nbsp;<strong>UUID Koruması:</strong> Bağlantı gelince çift sipariş asla oluşmaz</div>
+            </div>
+        </div>
+        <div class="post-footer">
+            <span>Android &amp; iOS Saha Satış Uygulaması</span>
+            <span class="cta-chip">Canlı Demo İste</span>
+        </div>
+    </div>
+
+    <!-- GÖRSEL 3: Risk Limiti & Patron Onayı -->
+    <div class="post-1080 theme-orange">
+        <div class="brand-pill"><i class="bi bi-shield-lock-fill" style="color:#fef08a;"></i> YapıPro Finans Kalkanı</div>
+        <div>
+            <span class="tag-badge" style="background:#111827;color:#fff;">RİSK KONTROLÜ</span>
+            <h1 class="post-title">Risk Limiti Aşan Müşteriye İzinsiz Mal Çıkılmaz!</h1>
+            <p class="post-desc">Konkordato veya kredi limiti aşımı tespit edildiğinde sistem sevkiyatı durdurur, Patron Onayına düşürür.</p>
+            <div class="visual-box">
+                <div><i class="bi bi-exclamation-triangle-fill" style="color:#fef08a;"></i> &nbsp;Limit Aşımı → Otomatik <strong>Patron Onayı Bekliyor</strong></div>
+                <div style="margin-top:14px;"><i class="bi bi-check2-square" style="color:#bbf7d0;"></i> &nbsp;Patron tek tıkla onaylar veya reddeder</div>
+            </div>
+        </div>
+        <div class="post-footer">
+            <span>Sermayenizi Kötü Alacaklardan Koruyun</span>
+            <span class="cta-chip">Hemen Başla</span>
+        </div>
+    </div>
+
+    <!-- GÖRSEL 4: Kısmi İrsaliye & UBL-TR 1.2 e-Fatura -->
+    <div class="post-1080 theme-light">
+        <div class="brand-pill"><i class="bi bi-receipt-cutoff" style="color:#e8601c;"></i> YapıPro E-Fatura</div>
+        <div>
+            <span class="tag-badge" style="background:#122c52;color:#fff;">KISMİ SEVK &amp; UBL-TR 1.2</span>
+            <h1 class="post-title">100 Torbanın 60'ını Bugün Sevk Et, Kalanını Takip Et!</h1>
+            <p class="post-desc">Kısmi irsaliye ile şantiyeye parçalı sevkiyat yapın; karışık %20, %10, %1 KDV'li UBL-TR 1.2 XML faturanızı tek tıkla indirin.</p>
+            <div class="visual-box">
+                <div><strong>Sipariş:</strong> 100 Torba &rarr; <strong>Bugün Sevk:</strong> 60 Torba &rarr; <strong>Kalan:</strong> 40 Torba</div>
+                <div style="margin-top:12px;"><strong>GİB UBL-TR 1.2 XML:</strong> Tam uyumlu KDV kırılımı</div>
+            </div>
+        </div>
+        <div class="post-footer">
+            <span>Hatasız İrsaliye &amp; E-Fatura Süreci</span>
+            <span class="cta-chip">Demo Talep Et</span>
+        </div>
+    </div>
+
+    <!-- GÖRSEL 5: 30 Günlük Nakit Akışı Tahmini -->
+    <div class="post-1080 theme-green">
+        <div class="brand-pill"><i class="bi bi-graph-up-arrow" style="color:#fde047;"></i> YapıPro Patron Paneli</div>
+        <div>
+            <span class="tag-badge" style="background:#fde047;color:#064e3b;">NAKİT AKIŞI TAHMİNİ</span>
+            <h1 class="post-title">Önümüzdeki 30 Günde Kasaya Ne Kadar Girecek?</h1>
+            <p class="post-desc">Portföydeki vadeli çekler, açık satış faturaları ve tedarikçi ödemelerini tek grafikte görün.</p>
+            <div class="visual-box">
+                <div><i class="bi bi-arrow-down-circle-fill" style="color:#bbf7d0;"></i> &nbsp;Vadesi Gelen Çekler + Açık Faturalar</div>
+                <div style="margin-top:14px;"><i class="bi bi-arrow-up-circle-fill" style="color:#fecaca;"></i> &nbsp;Tedarikçi Ödeme Çıkışları &amp; Net Nakit</div>
+            </div>
+        </div>
+        <div class="post-footer">
+            <span>TCMB EUR Kuru Otomatik Güncellenir</span>
+            <span class="cta-chip">Patron Panelini Gör</span>
+        </div>
+    </div>
+
+</div>
+
+<h2 class="section-heading">Bölüm 2: 5 Slaytlık LinkedIn Carousel Tasarımı (1080×1080 px)</h2>
+
+<div class="grid-wrapper">
+
+    <!-- SLAYT 1 -->
+    <div class="post-1080 theme-navy">
+        <div class="brand-pill">SLAYT 1 / 5 &nbsp;|&nbsp; YapıPro ERP</div>
+        <div>
+            <span class="tag-badge" style="background:#e8601c;color:#fff;">YAPI MARKET TOPTANCILARI</span>
+            <h1 class="post-title">Toptan İnşaat Malzemesi Satışında Kârlılığı Yiyen 3 Gizli Hata</h1>
+            <p class="post-desc">Sivas ve Anadolu toptancılarının her ay farkında olmadan kaybettiği parayı nasıl geri kazanırsınız?</p>
+        </div>
+        <div class="post-footer">
+            <span>Kaydırın &rarr;</span>
+            <span class="cta-chip">YapıPro ERP</span>
+        </div>
+    </div>
+
+    <!-- SLAYT 2 -->
+    <div class="post-1080 theme-light">
+        <div class="brand-pill">SLAYT 2 / 5 &nbsp;|&nbsp; HATA #1</div>
+        <div>
+            <span class="tag-badge" style="background:#dc2626;color:#fff;">STOK &amp; BİRİM KAOSU</span>
+            <h1 class="post-title">Depoda Torba, Faturada Kilo: Yanlış Maliyet Hesabı</h1>
+            <p class="post-desc">Birim dönüşümü otomatik olmayan yazılımlarda MERKEZ ve OSB depoları arası stok tutmaz, kâr marjı erir.</p>
+        </div>
+        <div class="post-footer">
+            <span>Çözüm: Otomatik Birim Çevrimi</span>
+            <span>2 / 5 &rarr;</span>
+        </div>
+    </div>
+
+    <!-- SLAYT 3 -->
+    <div class="post-1080 theme-light">
+        <div class="brand-pill">SLAYT 3 / 5 &nbsp;|&nbsp; HATA #2</div>
+        <div>
+            <span class="tag-badge" style="background:#d97706;color:#fff;">KONTROLSÜZ VERESİYE</span>
+            <h1 class="post-title">Blokeli veya Limiti Dolmuş Müşteriye Mal Çıkmak</h1>
+            <p class="post-desc">Plasiyer sahada müşterinin güncel riskini bilmezse tahsilatı imkânsız alacaklar büyür.</p>
+        </div>
+        <div class="post-footer">
+            <span>Çözüm: Anlık Risk Limiti &amp; Patron Onayı</span>
+            <span>3 / 5 &rarr;</span>
+        </div>
+    </div>
+
+    <!-- SLAYT 4 -->
+    <div class="post-1080 theme-light">
+        <div class="brand-pill">SLAYT 4 / 5 &nbsp;|&nbsp; HATA #3</div>
+        <div>
+            <span class="tag-badge" style="background:#2563eb;color:#fff;">KÖR NAKİT YÖNETİMİ</span>
+            <h1 class="post-title">30 Gün Sonraki Çek ve Ödeme Dengesini Görememek</h1>
+            <p class="post-desc">Excel tablolarında kaybolan çek vadeleri ve 90+ gün gecikmiş faturalar nakit krizine yol açar.</p>
+        </div>
+        <div class="post-footer">
+            <span>Çözüm: 30 Günlük Nakit Akışı Tahmini</span>
+            <span>4 / 5 &rarr;</span>
+        </div>
+    </div>
+
+    <!-- SLAYT 5 -->
+    <div class="post-1080 theme-orange">
+        <div class="brand-pill">SLAYT 5 / 5 &nbsp;|&nbsp; ÇÖZÜM</div>
+        <div>
+            <span class="tag-badge" style="background:#111827;color:#fff;">24 SAATTE CANLIYA GEÇİN</span>
+            <h1 class="post-title">YapıPro ERP ile Tüm Operasyon Tek Ekranda!</h1>
+            <p class="post-desc">Mevcut Excel/CSV verilerinizi 24 saatte ücretsiz aktaralım, 14 gün ücretsiz test edin.</p>
+        </div>
+        <div class="post-footer">
+            <span>yapiproerp.com/demo</span>
+            <span class="cta-chip">Ücretsiz Demo Alın</span>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
