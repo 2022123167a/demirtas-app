@@ -30,7 +30,7 @@
 
 ## 3. Dönüşüm Ölçüm ve UTM Takip Planı
 
-1. **Web Sitesi (`landing/index.html`) İzleme Kodları:**
+1. **Web Sitesi (https://demirtas-app-production.up.railway.app/landing/ — `landing/index.html`) İzleme Kodları:**
    - **Google Analytics 4 (`gtag`):** Demo Talep Formu gönderildiğinde `generate_lead` olayı tetiklenir.
    - **Meta Pixel:** Sayfa açılışında `PageView`, form gönderiminde `fbq('track', 'Lead')` dönüşüm olayı ateşlenir.
 2. **UTM Parametre Standardı:**

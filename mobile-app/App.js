@@ -16,13 +16,23 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { StatusBar } from 'expo-status-bar';
 import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 
-// Sunucu API adresi (Yerel ağdaki PHP sunucusu)
-const DEFAULT_API_URL = 'http://192.168.1.101:8000/api/sync.php';
+// Canlı Railway HTTPS API adresi
+const DEFAULT_API_URL = 'https://demirtas-app-production.up.railway.app/api/sync.php';
 
 const LEGACY_API_URLS = [
+  'http://192.168.1.101:8000/api/sync.php',
   'http://192.168.1.101/demirtas-erp/api/sync.php',
   'http://10.0.2.2/demirtas-erp/api/sync.php',
+  'http://localhost:8000/api/sync.php',
+  'http://localhost/demirtas-erp/api/sync.php',
 ];
+
+function isLocalLegacyUrl(url) {
+  const trimmed = String(url || '').trim();
+  if (!trimmed) return true;
+  if (LEGACY_API_URLS.includes(trimmed)) return true;
+  return /^http:\/\/(192\.168\.|10\.0\.2\.2|127\.0\.0\.1|localhost)/i.test(trimmed);
+}
 
 const STORAGE_KEYS = {
   AUTH: '@demirtas_auth',
@@ -82,8 +92,10 @@ function MainApp() {
           AsyncStorage.getItem(STORAGE_KEYS.PRODUCTS),
           AsyncStorage.getItem(STORAGE_KEYS.PENDING_ORDERS),
         ]);
-        if (savedUrl && !LEGACY_API_URLS.includes(savedUrl.trim())) {
+        if (savedUrl && !isLocalLegacyUrl(savedUrl)) {
           setApiUrl(savedUrl.trim());
+        } else {
+          await AsyncStorage.setItem(STORAGE_KEYS.API_URL, DEFAULT_API_URL);
         }
         const parsedAuth = safeJsonParse(savedAuth, null);
         if (parsedAuth && parsedAuth.token && parsedAuth.user) setAuth(parsedAuth);
@@ -299,7 +311,7 @@ function MainApp() {
             autoCapitalize="none"
             autoCorrect={false}
             keyboardType="url"
-            placeholder="http://192.168.1.101:8000/api/sync.php"
+            placeholder="https://demirtas-app-production.up.railway.app/api/sync.php"
           />
 
           <Text style={styles.label}>Kullanıcı Adı</Text>

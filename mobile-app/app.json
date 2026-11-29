@@ -11,6 +11,7 @@
     },
     "android": {
       "package": "com.demirtas.sahasatis",
+      "versionCode": 1,
       "adaptiveIcon": {
         "backgroundColor": "#1a3c6e"
       }

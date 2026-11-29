@@ -2,6 +2,11 @@
 
 Sivas ve çevre illerde faaliyet gösteren yapı market ve hırdavat toptancıları için geliştirilmiş; veri aktarımı, rol bazlı yetkilendirme, çoklu depo stok takibi, GİB UBL-TR 1.2 e-Fatura, çek/nakit akışı yönetimi, salt okunur yapay zekâ asistanı ve çevrimdışı mobil saha satış uygulamasını içeren uçtan uca ERP çözümü.
 
+> **Canlı Demo (Railway):** https://demirtas-app-production.up.railway.app  
+> **Giriş Ekranı:** https://demirtas-app-production.up.railway.app/login.php  
+> **Tanıtım Sayfası (Landing):** https://demirtas-app-production.up.railway.app/landing/  
+> **Mobil Senkronizasyon API:** https://demirtas-app-production.up.railway.app/api/sync.php
+
 ---
 
 ## 1. Kurulum Adımları
@@ -12,7 +17,7 @@ Sivas ve çevre illerde faaliyet gösteren yapı market ve hırdavat toptancıla
 2. **Veritabanı Ayarları:**
    - `config/db.php` dosyası `127.0.0.1`, kullanıcı `root`, şifre `""` ve `utf8mb4` ayarlarıyla hazırdır.
 3. **Eski Verilerin Aktarımı (CSV Migration):**
-   - Tarayıcıdan `http://localhost/demirtas-erp/import.php` adresini çalıştırın.
+   - Tarayıcıdan canlı ortamda `https://demirtas-app-production.up.railway.app/import.php` (yerel XAMPP'ta `http://localhost/demirtas-erp/import.php`) adresini çalıştırın.
    - `data/cariler.csv` (312 satır) ve `data/urunler.csv` (498 satır) temizlenip aktarıldıktan sonra otomatik olarak `migration_report.php` rapor ekranına yönlendirileceksiniz.
 4. **Sisteme Giriş:**
    - `login.php` üzerinden aşağıdaki deneme kullanıcılarıyla giriş yapabilirsiniz.

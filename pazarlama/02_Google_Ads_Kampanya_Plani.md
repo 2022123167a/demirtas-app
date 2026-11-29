@@ -3,7 +3,8 @@
 ## 1. Kampanya Genel Kurgusu
 - **Kampanya Türü:** Arama Ağı Kampanyası (Search — Lead Generation)
 - **Hedef Coğrafya:** Sivas (Merkez, OSB, Şarkışla, Suşehri, Zara) ve çevre iller (Kayseri, Yozgat, Tokat, Erzincan, Malatya)
-- **Dönüşüm Hedefi:** `landing/index.html` üzerindeki Demo Talep Formu gönderimi (`generate_lead` GA4 olayı)
+- **Canlı Demo & Hedef URL:** https://demirtas-app-production.up.railway.app (Tanıtım sayfası: https://demirtas-app-production.up.railway.app/landing/)
+- **Dönüşüm Hedefi:** `https://demirtas-app-production.up.railway.app/landing/` (`landing/index.html`) üzerindeki Demo Talep Formu gönderimi (`generate_lead` GA4 olayı)
 - **Aylık Toplam Bütçe:** **15.000 TL** (Günlük ortalama: 500 TL)
 
 ---

@@ -16,4 +16,4 @@ npm install
 npx expo start
 ```
 
-> **Not:** Fiziksel Android/iOS cihazdan veya emülatörden yerel XAMPP sunucusuna bağlanmak için giriş ekranındaki **Sunucu API Adresi** alanına bilgisayarınızın yerel ağ IP adresini (örneğin `http://192.168.1.35/demirtas-erp/api/sync.php`) yazın. Android emülatör için varsayılan `10.0.2.2` adresi tanımlıdır.
+> **Canlı API Adresi:** Uygulama varsayılan olarak canlı Railway sunucusuna (`https://demirtas-app-production.up.railway.app/api/sync.php`) bağlanır. Android APK derlemek için `npx eas-cli build -p android --profile preview` komutunu kullanabilirsiniz.
