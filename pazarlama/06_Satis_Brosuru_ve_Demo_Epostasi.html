@@ -3,175 +3,898 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>YapıPro ERP — A4 Satış Broşürü ve Demo Davet E-postası</title>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <title>YapıPro ERP — A4 Kurumsal Satış Broşürü ve Demo Davet E-postası</title>
+
+    <!-- Google Fonts: Plus Jakarta Sans (Başlıklar) & Inter (Gövde ve Tablolar) — Türkçe (latin-ext) tam destek -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
     <style>
+        :root {
+            --navy-950: #0f172a;
+            --navy-900: #1e3a8a;
+            --blue-700: #1d4ed8;
+            --blue-50:  #eff6ff;
+            --blue-100: #dbeafe;
+            --amber-500:#f59e0b;
+            --amber-400:#fbbf24;
+            --amber-50: #fffbeb;
+            --slate-900:#0f172a;
+            --slate-700:#334155;
+            --slate-600:#475569;
+            --slate-500:#64748b;
+            --slate-200:#e2e8f0;
+            --slate-100:#f1f5f9;
+            --slate-50: #f8fafc;
+            --emerald-600: #059669;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: #e2e8f0;
+            color: var(--slate-900);
+            -webkit-font-smoothing: antialiased;
+            -webkit-print-color-adjust: exact !important;
+            print-color-adjust: exact !important;
+        }
+
         body {
-            background: #e5e7eb;
-            font-family: 'Segoe UI', system-ui, sans-serif;
-            padding: 24px;
+            padding: 24px 16px 48px;
         }
-        .a4-page {
-            width: 210mm;
-            min-height: 297mm;
-            margin: 0 auto 32px;
-            background: #fff;
-            padding: 16mm;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+
+        h1, h2, h3, h4, .font-display {
+            font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+            line-height: 1.2;
+            letter-spacing: -0.02em;
         }
-        .brochure-hero {
-            background: linear-gradient(135deg, #122c52 0%, #1f5399 100%);
-            color: #fff;
-            padding: 22px 26px;
-            border-radius: 12px;
-            margin-bottom: 18px;
-        }
-        .email-box {
+
+        /* ── Üst Kontrol Çubuğu (Sadece Ekranda) ───────────────────────────── */
+        .toolbar {
             max-width: 210mm;
-            margin: 0 auto;
-            background: #fff;
-            padding: 28px;
+            margin: 0 auto 20px;
+            background: #ffffff;
+            border: 1px solid var(--slate-200);
             border-radius: 12px;
-            box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+            padding: 12px 18px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            box-shadow: 0 4px 16px rgba(15, 23, 42, 0.08);
         }
+        .toolbar-info {
+            font-size: 13px;
+            color: var(--slate-600);
+        }
+        .toolbar-info strong {
+            color: var(--slate-900);
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .toolbar-actions {
+            display: flex;
+            gap: 8px;
+            flex-shrink: 0;
+        }
+        .btn-action {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            border: none;
+            border-radius: 8px;
+            padding: 9px 16px;
+            font-family: 'Inter', sans-serif;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.12s, background-color 0.15s;
+        }
+        .btn-action:active { transform: scale(0.98); }
+        .btn-print {
+            background: linear-gradient(135deg, var(--navy-950), var(--blue-700));
+            color: #ffffff;
+        }
+        .btn-print:hover { filter: brightness(1.08); }
+        .btn-copy {
+            background: var(--slate-100);
+            color: var(--slate-900);
+            border: 1px solid var(--slate-200);
+        }
+        .btn-copy:hover { background: var(--slate-200); }
+
+        /* ═══════════════════════════════════════════════════════════════════
+           SAYFA 1: TEK SAYFALIK A4 KURUMSAL SATIŞ BROŞÜRÜ (210mm x 297mm)
+           ═══════════════════════════════════════════════════════════════════ */
+        .brochure-page {
+            width: 210mm;
+            height: 297mm;
+            margin: 0 auto 28px;
+            background: #ffffff;
+            padding: 10mm;
+            box-shadow: 0 14px 40px rgba(15, 23, 42, 0.16);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            overflow: hidden;
+            position: relative;
+        }
+
+        /* ── Hero Bölümü ──────────────────────────────────────────────────── */
+        .brochure-hero {
+            background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 60%, #1d4ed8 100%);
+            color: #ffffff;
+            border-radius: 14px;
+            padding: 18px 22px 17px;
+            position: relative;
+            overflow: hidden;
+            border-top: 4px solid var(--amber-500);
+            box-shadow: 0 8px 22px rgba(15, 23, 42, 0.18);
+        }
+        .brochure-hero::after {
+            content: '';
+            position: absolute;
+            top: -50px;
+            right: -40px;
+            width: 190px;
+            height: 190px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(245, 158, 11, 0.22) 0%, rgba(245, 158, 11, 0) 70%);
+            pointer-events: none;
+        }
+        .hero-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 11px;
+        }
+        .brand-mark {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+        }
+        .brand-icon {
+            width: 34px;
+            height: 34px;
+            border-radius: 9px;
+            background: rgba(245, 158, 11, 0.18);
+            border: 1px solid rgba(251, 191, 36, 0.45);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--amber-400);
+            font-size: 17px;
+        }
+        .brand-name {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 800;
+            font-size: 19px;
+            letter-spacing: -0.02em;
+            color: #ffffff;
+        }
+        .brand-tag {
+            font-size: 10px;
+            color: #cbd5e1;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            display: block;
+            margin-top: 1px;
+        }
+        .amber-badge {
+            background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%);
+            color: #0f172a;
+            font-family: 'Inter', sans-serif;
+            font-size: 10.5px;
+            font-weight: 700;
+            padding: 5px 11px;
+            border-radius: 999px;
+            white-space: nowrap;
+            box-shadow: 0 2px 8px rgba(245, 158, 11, 0.35);
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+        }
+        .hero-title {
+            font-size: 21.5px;
+            font-weight: 800;
+            color: #ffffff;
+            margin-bottom: 7px;
+            max-width: 96%;
+        }
+        .hero-subtitle {
+            font-size: 11.8px;
+            line-height: 1.46;
+            color: #dbeafe;
+            margin-bottom: 13px;
+            max-width: 96%;
+        }
+        .hero-metrics {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            padding-top: 11px;
+            border-top: 1px solid rgba(255, 255, 255, 0.16);
+        }
+        .metric-pill {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(255, 255, 255, 0.09);
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            border-radius: 8px;
+            padding: 6px 10px;
+        }
+        .metric-pill i {
+            color: var(--amber-400);
+            font-size: 15px;
+            flex-shrink: 0;
+        }
+        .metric-val {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 12px;
+            font-weight: 800;
+            color: #ffffff;
+            line-height: 1.15;
+        }
+        .metric-lbl {
+            font-size: 9.8px;
+            color: #cbd5e1;
+            line-height: 1.2;
+        }
+
+        /* ── Bölüm Başlıkları ─────────────────────────────────────────────── */
+        .section-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 8px;
+        }
+        .section-title {
+            font-size: 13.5px;
+            font-weight: 800;
+            color: var(--navy-950);
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+        }
+        .section-title::before {
+            content: '';
+            width: 4px;
+            height: 15px;
+            border-radius: 2px;
+            background: var(--amber-500);
+            display: inline-block;
+        }
+        .section-kicker {
+            font-size: 10px;
+            font-weight: 600;
+            color: var(--slate-500);
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+        }
+
+        /* ── 6 Özellik Kartı Grid (2 Sütun) ───────────────────────────────── */
+        .features-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 9px 11px;
+        }
+        .feature-card {
+            background: #ffffff;
+            border: 1px solid var(--slate-200);
+            border-left: 3.5px solid var(--blue-700);
+            border-radius: 10px;
+            padding: 10px 12px;
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+        }
+        .feature-icon {
+            width: 34px;
+            height: 34px;
+            border-radius: 9px;
+            background: var(--blue-50);
+            border: 1px solid var(--blue-100);
+            color: var(--blue-700);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+            flex-shrink: 0;
+            margin-top: 1px;
+        }
+        .feature-body h3 {
+            font-size: 12.2px;
+            font-weight: 700;
+            color: var(--slate-900);
+            margin-bottom: 3px;
+        }
+        .feature-body p {
+            font-size: 10.6px;
+            line-height: 1.42;
+            color: var(--slate-600);
+        }
+
+        /* ── Paket Karşılaştırma Tablosu ──────────────────────────────────── */
+        .pricing-wrap {
+            border: 1px solid var(--slate-200);
+            border-radius: 11px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+        }
+        .pricing-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 10.8px;
+        }
+        .pricing-table thead th {
+            background: var(--navy-950);
+            color: #ffffff;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 700;
+            font-size: 10.5px;
+            letter-spacing: 0.01em;
+            text-align: left;
+            padding: 8px 11px;
+        }
+        .pricing-table thead th.text-right {
+            text-align: right;
+        }
+        .pricing-table tbody td {
+            padding: 9px 11px;
+            border-top: 1px solid var(--slate-200);
+            vertical-align: middle;
+            color: var(--slate-700);
+            line-height: 1.38;
+        }
+        .pricing-table tbody tr {
+            background: #ffffff;
+        }
+        .pricing-table tbody tr.plan-featured {
+            background: linear-gradient(90deg, #eff6ff 0%, #fffbeb 100%);
+            outline: 1.8px solid var(--amber-500);
+            outline-offset: -1.8px;
+        }
+        .pricing-table tbody tr.plan-featured td:first-child {
+            border-left: 4px solid var(--amber-500);
+        }
+        .plan-name {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 800;
+            font-size: 12px;
+            color: var(--navy-950);
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 5px;
+        }
+        .popular-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 3px;
+            background: var(--amber-500);
+            color: #0f172a;
+            font-family: 'Inter', sans-serif;
+            font-size: 8.8px;
+            font-weight: 700;
+            padding: 2px 6px;
+            border-radius: 999px;
+            text-transform: uppercase;
+            letter-spacing: 0.03em;
+            white-space: nowrap;
+        }
+        .plan-price {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 800;
+            font-size: 13.5px;
+            color: var(--navy-900);
+            text-align: right;
+            white-space: nowrap;
+        }
+        .plan-price small {
+            font-family: 'Inter', sans-serif;
+            font-size: 9.5px;
+            font-weight: 500;
+            color: var(--slate-500);
+            display: block;
+        }
+        .plan-featured .plan-price {
+            color: #b45309;
+        }
+
+        /* ── Alt CTA & İletişim Şeridi ────────────────────────────────────── */
+        .cta-footer {
+            background: linear-gradient(135deg, #0f172a 0%, #172554 100%);
+            color: #ffffff;
+            border-radius: 12px;
+            padding: 13px 16px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 14px;
+            border-bottom: 3px solid var(--amber-500);
+        }
+        .cta-left {
+            flex: 1;
+        }
+        .cta-headline {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 13.5px;
+            font-weight: 800;
+            color: #ffffff;
+            margin-bottom: 3px;
+        }
+        .cta-headline span {
+            color: var(--amber-400);
+        }
+        .cta-sub {
+            font-size: 10.5px;
+            color: #cbd5e1;
+            margin-bottom: 7px;
+            line-height: 1.35;
+        }
+        .cta-contacts {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            font-size: 10.2px;
+            color: #e2e8f0;
+        }
+        .cta-contacts span {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .cta-contacts i {
+            color: var(--amber-400);
+        }
+        .cta-right {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            border-radius: 10px;
+            padding: 8px 11px;
+            flex-shrink: 0;
+        }
+        .qr-box {
+            width: 44px;
+            height: 44px;
+            background: #ffffff;
+            border-radius: 6px;
+            padding: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+        .cta-url-box {
+            text-align: left;
+        }
+        .cta-url-label {
+            font-size: 9px;
+            font-weight: 700;
+            color: var(--amber-400);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 2px;
+        }
+        .cta-url-link {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 10.2px;
+            font-weight: 700;
+            color: #ffffff;
+            text-decoration: none;
+            display: block;
+            line-height: 1.25;
+        }
+
+        /* ═══════════════════════════════════════════════════════════════════
+           SAYFA 2: DEMO DAVET E-POSTASI ŞABLONU
+           ═══════════════════════════════════════════════════════════════════ */
+        .email-section {
+            width: 210mm;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 14px;
+            padding: 14mm;
+            box-shadow: 0 10px 30px rgba(15, 23, 42, 0.12);
+            page-break-before: always;
+            break-before: page;
+        }
+        .email-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 2px solid var(--slate-100);
+            padding-bottom: 12px;
+            margin-bottom: 16px;
+        }
+        .email-header h2 {
+            font-size: 17px;
+            font-weight: 800;
+            color: var(--navy-950);
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .email-header h2 i {
+            color: var(--blue-700);
+        }
+        .email-tag {
+            font-size: 11px;
+            font-weight: 600;
+            color: var(--blue-700);
+            background: var(--blue-50);
+            border: 1px solid var(--blue-100);
+            padding: 4px 10px;
+            border-radius: 999px;
+        }
+        .email-card {
+            background: var(--slate-50);
+            border: 1px solid var(--slate-200);
+            border-radius: 12px;
+            padding: 20px 24px;
+            font-size: 12.5px;
+            line-height: 1.65;
+            color: var(--slate-700);
+        }
+        .email-subject {
+            background: #ffffff;
+            border: 1px solid var(--slate-200);
+            border-left: 4px solid var(--blue-700);
+            border-radius: 8px;
+            padding: 10px 14px;
+            margin-bottom: 16px;
+            color: var(--slate-900);
+        }
+        .email-card p {
+            margin-bottom: 11px;
+        }
+        .email-card ol,
+        .email-card ul {
+            margin: 0 0 13px 20px;
+        }
+        .email-card li {
+            margin-bottom: 5px;
+        }
+        .email-card a {
+            color: var(--blue-700);
+            font-weight: 600;
+        }
+        .email-signature {
+            margin-top: 14px;
+            padding-top: 12px;
+            border-top: 1px solid var(--slate-200);
+            color: var(--slate-900);
+        }
+
+        /* ═══════════════════════════════════════════════════════════════════
+           BASKI (PDF) KURALLARI — KUSURSUZ 2 SAYFA (SAYFA 1 BROŞÜR, SAYFA 2 E-POSTA)
+           ═══════════════════════════════════════════════════════════════════ */
+        @page {
+            size: A4 portrait;
+            margin: 10mm;
+        }
+
         @media print {
-            body { background: #fff; padding: 0; }
-            .no-print { display: none !important; }
-            .a4-page { box-shadow: none; margin: 0; width: 100%; }
-            @page { size: A4 portrait; margin: 0; }
+            html, body {
+                background: #ffffff !important;
+                padding: 0 !important;
+                margin: 0 !important;
+            }
+            .no-print {
+                display: none !important;
+            }
+            .brochure-page {
+                width: 100% !important;
+                height: 277mm !important;
+                max-height: 277mm !important;
+                margin: 0 !important;
+                padding: 0 !important;
+                box-shadow: none !important;
+                border-radius: 0 !important;
+                overflow: hidden !important;
+                page-break-after: always !important;
+                break-after: page !important;
+            }
+            .email-section {
+                width: 100% !important;
+                margin: 0 !important;
+                padding: 0 !important;
+                box-shadow: none !important;
+                border-radius: 0 !important;
+                page-break-before: always !important;
+                break-before: page !important;
+            }
         }
     </style>
 </head>
 <body>
 
-<div class="text-center mb-3 no-print">
-    <button onclick="window.print()" class="btn btn-primary">
-        <i class="bi bi-printer me-1"></i>A4 Satış Broşürünü PDF Olarak Yazdır
-    </button>
+<!-- Ekran Araç Çubuğu (Baskıda gizlenir) -->
+<div class="toolbar no-print">
+    <div class="toolbar-info">
+        <strong>YapıPro ERP — A4 Satış Broşürü &amp; Demo Davet Şablonu</strong><br>
+        1. Sayfa: Tek sayfalık A4 kurumsal broşür &nbsp;•&nbsp; 2. Sayfa: Demo davet e-postası şablonu
+    </div>
+    <div class="toolbar-actions">
+        <button type="button" class="btn-action btn-copy" onclick="copyEmailText(this)">
+            <i class="bi bi-clipboard"></i> E-postayı Kopyala
+        </button>
+        <button type="button" class="btn-action btn-print" onclick="window.print()">
+            <i class="bi bi-printer-fill"></i> PDF Olarak Yazdır (Ctrl+P)
+        </button>
+    </div>
 </div>
 
 <!-- ═══════════════════════════════════════════════════════════════════════════
-     BÖLÜM 1: TEK SAYFALIK A4 SATIŞ BROŞÜRÜ
+     SAYFA 1: TEK SAYFALIK A4 SATIŞ BROŞÜRÜ
 ════════════════════════════════════════════════════════════════════════════ -->
-<div class="a4-page">
-    <div class="brochure-hero">
-        <div class="d-flex justify-content-between align-items-center mb-2">
-            <span class="fw-bold fs-4"><i class="bi bi-bricks text-warning me-2"></i>YapıPro ERP</span>
-            <span class="badge bg-warning text-dark">Yapı Market &amp; Hırdavat Toptancılarına Özel</span>
+<section class="brochure-page">
+
+    <!-- 1. HERO ALANI -->
+    <header class="brochure-hero">
+        <div class="hero-top">
+            <div class="brand-mark">
+                <span class="brand-icon"><i class="bi bi-bricks"></i></span>
+                <div>
+                    <span class="brand-name">YapıPro ERP</span>
+                    <span class="brand-tag">Demirtaş Yapı Market &amp; Hırdavat Platformu</span>
+                </div>
+            </div>
+            <span class="amber-badge">
+                <i class="bi bi-award-fill"></i> Yapı Market &amp; Hırdavat Toptancılarına Özel
+            </span>
         </div>
-        <h2 class="fw-bold mb-2">Ön Muhasebe, Çoklu Depo ve İnternetsiz Saha Satış Tek Platformda</h2>
-        <p class="small opacity-90 mb-0">
-            Sivas ve çevre illerdeki inşaat malzemesi toptancıları için geliştirilen YapıPro ERP ile stok, cari, çek ve saha sipariş süreçlerinizi 24 saatte dijitalleştirin.
+
+        <h1 class="hero-title">Ön Muhasebe, Çoklu Depo ve İnternetsiz Saha Satış Tek Platformda</h1>
+        <p class="hero-subtitle">
+            Sivas ve çevre illerdeki inşaat malzemesi toptancıları için geliştirilen YapıPro ERP ile stok, birim dönüşümü, cari risk limiti, çek portföyü ve şantiye sipariş süreçlerinizi 24 saatte dijitalleştirin.
         </p>
+
+        <div class="hero-metrics">
+            <div class="metric-pill">
+                <i class="bi bi-lightning-charge-fill"></i>
+                <div>
+                    <div class="metric-val">24 Saatte Canlıya Geçiş</div>
+                    <div class="metric-lbl">Ücretsiz Excel / CSV aktarım</div>
+                </div>
+            </div>
+            <div class="metric-pill">
+                <i class="bi bi-wifi-off"></i>
+                <div>
+                    <div class="metric-val">%100 Çevrimdışı Mobil</div>
+                    <div class="metric-lbl">UUID ile sıfır çift sipariş</div>
+                </div>
+            </div>
+            <div class="metric-pill">
+                <i class="bi bi-shield-fill-check"></i>
+                <div>
+                    <div class="metric-val">GİB UBL-TR 1.2 Uyumlu</div>
+                    <div class="metric-lbl">Çoklu KDV &amp; kısmi irsaliye</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. TEMEL MODÜLLER (6 KART — 2x3 GRID) -->
+    <div>
+        <div class="section-bar">
+            <h2 class="section-title">Sektöre Özel 6 Temel Çözüm Modülü</h2>
+            <span class="section-kicker">KOBİ &amp; Toptan İnşaat Operasyonları</span>
+        </div>
+
+        <div class="features-grid">
+            <article class="feature-card">
+                <div class="feature-icon"><i class="bi bi-boxes"></i></div>
+                <div class="feature-body">
+                    <h3>Çoklu Depo &amp; Otomatik Birim Çevrimi</h3>
+                    <p>MERKEZ ve OSB depolarınızı anlık izleyin. 1 Torba = 50 KG, 1 Kutu = 1,44 m² gibi dönüşümleri otomatik hesaplayın, kritik stok uyarıları alın.</p>
+                </div>
+            </article>
+
+            <article class="feature-card">
+                <div class="feature-icon"><i class="bi bi-phone-fill"></i></div>
+                <div class="feature-body">
+                    <h3>Offline Mobil Saha Satış Uygulaması</h3>
+                    <p>Plasiyerler şantiyede internet çekmese bile müşteri riskini görüp sipariş alır. UUID koruması sayesinde bağlantı geldiğinde çift sipariş asla oluşmaz.</p>
+                </div>
+            </article>
+
+            <article class="feature-card">
+                <div class="feature-icon"><i class="bi bi-shield-lock-fill"></i></div>
+                <div class="feature-body">
+                    <h3>Risk Limiti &amp; Tek Tık Patron Onayı</h3>
+                    <p>Konkordato veya kredi limitini aşan carilerin siparişleri otomatik Patron Onayına düşer. Yetkisiz sevkiyat riskini tamamen ortadan kaldırın.</p>
+                </div>
+            </article>
+
+            <article class="feature-card">
+                <div class="feature-icon"><i class="bi bi-receipt-cutoff"></i></div>
+                <div class="feature-body">
+                    <h3>Kısmi İrsaliye &amp; GİB UBL-TR 1.2 XML</h3>
+                    <p>100 torbalık siparişin 60'ını bugün sevk edip kalanını takip edin. Karma %20, %10, %1 KDV kırılımlı GİB UBL-TR 1.2 XML faturanızı tek tıkla indirin.</p>
+                </div>
+            </article>
+
+            <article class="feature-card">
+                <div class="feature-icon"><i class="bi bi-cash-coin"></i></div>
+                <div class="feature-body">
+                    <h3>Çek Portföyü &amp; 30 Günlük Nakit Akışı</h3>
+                    <p>Portföydeki vadeli çekler, 0-30-60-90+ gün alacak yaşlandırma raporu ve TCMB günlük EUR kuruyla 30 günlük nakit akışınızı öngörün.</p>
+                </div>
+            </article>
+
+            <article class="feature-card">
+                <div class="feature-icon"><i class="bi bi-stars"></i></div>
+                <div class="feature-body">
+                    <h3>Salt Okunur YZ Patron Asistanı</h3>
+                    <p>"En çok borcu olan 5 müşteri kim?" diye Türkçe sorun; çift katmanlı yazma korumalı akıllı analiz motoru anlık tablo ve yönetici özeti sunsun.</p>
+                </div>
+            </article>
+        </div>
     </div>
 
-    <div class="row g-3 mb-3">
-        <div class="col-6">
-            <div class="border rounded p-3 h-100">
-                <h6 class="fw-bold text-primary"><i class="bi bi-boxes me-1"></i>Çoklu Depo &amp; Birim Çevrimi</h6>
-                <p class="small text-muted mb-0">MERKEZ ve OSB depolarınızı anlık izleyin. 1 Torba = 50 KG, 1 Kutu = 1,44 m² gibi dönüşümleri otomatik hesaplayın, kritik stok uyarıları alın.</p>
-            </div>
+    <!-- 3. PAKET KARŞILAŞTIRMA TABLOSU -->
+    <div>
+        <div class="section-bar">
+            <h2 class="section-title">Şeffaf Aylık Abonelik Paketleri</h2>
+            <span class="section-kicker">Kurulum &amp; Eski Veri Aktarımı Dahil • Gizli Bayi Ücreti Yok</span>
         </div>
-        <div class="col-6">
-            <div class="border rounded p-3 h-100">
-                <h6 class="fw-bold text-primary"><i class="bi bi-phone me-1"></i>Offline Mobil Saha Satış</h6>
-                <p class="small text-muted mb-0">Plasiyerler şantiyede internet çekmese bile müşteri riskini görüp sipariş alır. UUID koruması sayesinde çift sipariş asla oluşmaz.</p>
-            </div>
-        </div>
-        <div class="col-6">
-            <div class="border rounded p-3 h-100">
-                <h6 class="fw-bold text-primary"><i class="bi bi-shield-lock me-1"></i>Risk Limiti &amp; Patron Onayı</h6>
-                <p class="small text-muted mb-0">Blokeli veya kredi limitini aşan carilerin siparişleri otomatik Patron Onayına düşer. Tek tıkla onaylayın veya reddedin.</p>
-            </div>
-        </div>
-        <div class="col-6">
-            <div class="border rounded p-3 h-100">
-                <h6 class="fw-bold text-primary"><i class="bi bi-receipt-cutoff me-1"></i>Kısmi İrsaliye &amp; UBL-TR 1.2</h6>
-                <p class="small text-muted mb-0">Parçalı şantiye sevkiyatlarını kısmi irsaliye ile takip edin. %20, %10, %1 KDV kırılımlı GİB UBL-TR 1.2 XML faturanızı indirin.</p>
-            </div>
-        </div>
-        <div class="col-6">
-            <div class="border rounded p-3 h-100">
-                <h6 class="fw-bold text-primary"><i class="bi bi-cash-coin me-1"></i>Çek Takibi &amp; 30 Günlük Nakit Akışı</h6>
-                <p class="small text-muted mb-0">Portföydeki vadeli çekler, 0-30-60-90+ gün yaşlandırma raporu ve TCMB günlük EUR kuruyla nakit akışınızı yönetin.</p>
-            </div>
-        </div>
-        <div class="col-6">
-            <div class="border rounded p-3 h-100">
-                <h6 class="fw-bold text-primary"><i class="bi bi-stars me-1"></i>Salt Okunur YZ Patron Asistanı</h6>
-                <p class="small text-muted mb-0">"En çok borcu olan 5 müşteri kim?" diye Türkçe sorun; veritabanı yazma korumalı yapay zekâ anında raporlasın.</p>
-            </div>
+
+        <div class="pricing-wrap">
+            <table class="pricing-table">
+                <thead>
+                    <tr>
+                        <th style="width: 24%;">Paket Adı</th>
+                        <th style="width: 24%;">Kimler İçin?</th>
+                        <th style="width: 38%;">Öne Çıkan Özellikler</th>
+                        <th class="text-right" style="width: 14%;">Aylık Ücret</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <div class="plan-name">Başlangıç</div>
+                        </td>
+                        <td>Tek şubeli nalbur &amp; yapı marketler</td>
+                        <td>3 Kullanıcı, Cari/Çek Takibi, 1 Depo, Otomatik Birim Çevrimi, UBL-TR 1.2 XML</td>
+                        <td class="plan-price">1.950 ₺<small>+ KDV / ay</small></td>
+                    </tr>
+                    <tr class="plan-featured">
+                        <td>
+                            <div class="plan-name">
+                                Toptancı Pro
+                                <span class="popular-pill"><i class="bi bi-star-fill"></i> En Çok Tercih Edilen</span>
+                            </div>
+                        </td>
+                        <td><strong>Çoklu depo &amp; saha satış ekibi</strong></td>
+                        <td><strong>10 Kullanıcı + Sınırsız Plasiyer</strong>, MERKEZ/OSB Transfer, Offline Mobil APK, TCMB EUR Kuru, Yaşlandırma</td>
+                        <td class="plan-price">3.750 ₺<small>+ KDV / ay</small></td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <div class="plan-name">Kurumsal</div>
+                        </td>
+                        <td>Bölgesel dağıtıcılar &amp; yapı grupları</td>
+                        <td>Sınırsız Kullanıcı &amp; Depo, Patron Paneli 30 Gün Nakit Akışı, YZ Asistanı, Öncelikli 24 Saat CSV Geçişi</td>
+                        <td class="plan-price">6.450 ₺<small>+ KDV / ay</small></td>
+                    </tr>
+                </tbody>
+            </table>
         </div>
     </div>
 
-    <h6 class="fw-bold text-dark mb-2">Aylık Abonelik Paketleri (Kurulum &amp; Eski Veri Aktarımı Dahil)</h6>
-    <table class="table table-bordered table-sm small mb-3">
-        <thead class="table-primary">
-            <tr>
-                <th>Paket</th>
-                <th>Kimler İçin?</th>
-                <th>Öne Çıkan Özellikler</th>
-                <th class="text-end">Aylık Ücret</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td class="fw-bold">Başlangıç</td>
-                <td>Tek şubeli nalbur &amp; market</td>
-                <td>3 Kullanıcı, Cari/Çek, 1 Depo, UBL-TR XML</td>
-                <td class="text-end fw-bold">1.950 ₺</td>
-            </tr>
-            <tr class="table-warning">
-                <td class="fw-bold">Toptancı Pro</td>
-                <td>Çoklu depo &amp; saha satış ekibi</td>
-                <td>10 Kullanıcı, MERKEZ/OSB Transfer, Offline Mobil, TCMB Kur</td>
-                <td class="text-end fw-bold">3.750 ₺</td>
-            </tr>
-            <tr>
-                <td class="fw-bold">Kurumsal</td>
-                <td>Bölgesel dağıtıcılar</td>
-                <td>Sınırsız Kullanıcı, 30 Gün Nakit Akışı, YZ Asistanı, Ücretsiz CSV Aktarım</td>
-                <td class="text-end fw-bold">6.450 ₺</td>
-            </tr>
-        </tbody>
-    </table>
-
-    <div class="bg-light border rounded p-3 d-flex justify-content-between align-items-center">
-        <div class="small">
-            <strong>14 Gün Ücretsiz Deneyin!</strong> Mevcut Excel/CSV verilerinizi 24 saatte ücretsiz aktarıyoruz.<br>
-            <span class="text-muted">İletişim: satis@yapiproerp.com &nbsp;|&nbsp; 0 (346) 000 00 00 &nbsp;|&nbsp; Sivas OSB Teknoloji Merkezi</span>
+    <!-- 4. ALT CTA & İLETİŞİM ŞERİDİ -->
+    <footer class="cta-footer">
+        <div class="cta-left">
+            <div class="cta-headline"><span>14 Gün Ücretsiz Deneyin!</span> Eski Excel &amp; CSV Verilerinizi 24 Saatte Aktaralım.</div>
+            <div class="cta-sub">Bayi danışmanlığı beklemeden bugün 15 dakikalık canlı demo planlayın ve sisteminizi kendi ürünlerinizle test edin.</div>
+            <div class="cta-contacts">
+                <span><i class="bi bi-telephone-fill"></i> 0 (346) 000 00 00</span>
+                <span><i class="bi bi-envelope-fill"></i> satis@yapiproerp.com</span>
+                <span><i class="bi bi-geo-alt-fill"></i> Sivas OSB Teknoloji Merkezi</span>
+            </div>
         </div>
-        <a href="https://demirtas-app-production.up.railway.app" target="_blank" class="badge bg-primary p-2 text-decoration-none">demirtas-app-production.up.railway.app</a>
-    </div>
-</div>
+        <div class="cta-right">
+            <div class="qr-box" aria-label="Canlı Demo Web Rozeti">
+                <!-- Minimalist vektörel QR sembolü -->
+                <svg viewBox="0 0 36 36" width="36" height="36" fill="#0f172a" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="2" y="2" width="10" height="10" rx="1.5" fill="none" stroke="#0f172a" stroke-width="2.4"/>
+                    <rect x="5" y="5" width="4" height="4" rx="0.5"/>
+                    <rect x="24" y="2" width="10" height="10" rx="1.5" fill="none" stroke="#0f172a" stroke-width="2.4"/>
+                    <rect x="27" y="5" width="4" height="4" rx="0.5"/>
+                    <rect x="2" y="24" width="10" height="10" rx="1.5" fill="none" stroke="#0f172a" stroke-width="2.4"/>
+                    <rect x="5" y="27" width="4" height="4" rx="0.5"/>
+                    <rect x="16" y="4" width="4" height="4"/>
+                    <rect x="16" y="12" width="4" height="4"/>
+                    <rect x="16" y="19" width="4" height="4" fill="#1d4ed8"/>
+                    <rect x="23" y="16" width="4" height="4"/>
+                    <rect x="30" y="16" width="4" height="4"/>
+                    <rect x="23" y="24" width="4" height="4" fill="#f59e0b"/>
+                    <rect x="30" y="24" width="4" height="4"/>
+                    <rect x="16" y="28" width="4" height="6"/>
+                    <rect x="24" y="30" width="10" height="4"/>
+                </svg>
+            </div>
+            <div class="cta-url-box">
+                <div class="cta-url-label">Canlı Demo &amp; Başvuru</div>
+                <a class="cta-url-link" href="https://demirtas-app-production.up.railway.app/landing/" target="_blank">
+                    demirtas-app-production<br>.up.railway.app/landing/
+                </a>
+            </div>
+        </div>
+    </footer>
+
+</section>
 
 <!-- ═══════════════════════════════════════════════════════════════════════════
-     BÖLÜM 2: DEMO DAVET E-POSTASI ŞABLONU (Ekranda görüntülenir)
+     SAYFA 2: DEMO DAVET E-POSTASI ŞABLONU
 ════════════════════════════════════════════════════════════════════════════ -->
-<div class="email-box no-print">
-    <h5 class="fw-bold text-primary mb-3"><i class="bi bi-envelope-paper-fill me-2"></i>Potansiyel Müşterilere Gönderilecek Demo Davet E-postası</h5>
-    <div class="border rounded p-4 bg-light small" style="line-height: 1.65;">
-        <p><strong>Konu:</strong> [Firma Adı] için Çimento/Demir Birim Takibi ve Şantiyeden İnternetsiz Sipariş (15 Dk Canlı Demo)</p>
-        <hr>
+<section class="email-section">
+    <div class="email-header">
+        <h2><i class="bi bi-envelope-paper-fill"></i> Potansiyel Müşterilere Gönderilecek Demo Davet E-postası</h2>
+        <span class="email-tag">B2B Satış Şablonu • Sayfa 2</span>
+    </div>
+
+    <div class="email-card" id="emailTemplateBody">
+        <div class="email-subject">
+            <strong>Konu:</strong> [Firma Adı] için Çimento/Demir Birim Takibi ve Şantiyeden İnternetsiz Sipariş (15 Dk Canlı Demo)
+        </div>
+
         <p>Merhaba <strong>[Yetkili Adı] Bey / Hanım</strong>,</p>
-        <p>Sivas ve çevre illerdeki yapı market ve hırdavat toptancılarıyla yaptığımız görüşmelerde en sık duyduğumuz 3 sorun şunlar oluyor:</p>
+
+        <p>Sivas ve çevre illerdeki yapı market ve hırdavat toptancılarıyla yaptığımız görüşmelerde en sık duyduğumuz 3 operasyonel sorun şunlar oluyor:</p>
         <ol>
             <li>Çimento, demir ve seramikte <strong>torba/kilo/m² dönüşümleri</strong> yüzünden MERKEZ ve OSB depo stoklarının tutmaması,</li>
             <li>Sahadaki plasiyerlerin internet çekmeyen şantiyelerde sipariş alamaması veya <strong>risk limiti aşan müşteriye</strong> yanlışlıkla mal çıkılması,</li>
-            <li>Klasik ERP programlarının yüksek kurulum ve bayi danışmanlık maliyetleri.</li>
+            <li>Klasik ERP programlarının yüksek kurulum, ek modül ve bayi danışmanlık maliyetleri.</li>
         </ol>
+
         <p>Tam olarak bu sorunları çözmek için geliştirdiğimiz <strong>YapıPro ERP</strong> ile:</p>
         <ul>
-            <li>Plasiyerleriniz <strong>internet yokken bile</strong> mobilden sipariş alır, bağlantı geldiğinde çift kayıt olmadan merkeze düşer.</li>
+            <li>Plasiyerleriniz <strong>internet yokken bile</strong> mobilden sipariş alır, bağlantı geldiğinde UUID korumasıyla çift kayıt olmadan merkeze düşer.</li>
             <li>Blokeli veya kredi limitini aşan müşterilerin siparişleri otomatik olarak <strong>Patron Onayına</strong> düşer.</li>
             <li>Mevcut Excel/CSV cari ve ürün listelerinizi <strong>24 saat içinde ücretsiz temizleyip</strong> sisteme aktarırız.</li>
         </ul>
-        <p>Sizin de operasyonunuza nasıl hız kazandırabileceğimizi göstermek için bu hafta <strong>15 dakikalık ücretsiz bir canlı demo</strong> planlayabilir miyiz? Canlı demoyu hemen incelemek isterseniz: <a href="https://demirtas-app-production.up.railway.app" target="_blank">https://demirtas-app-production.up.railway.app</a></p>
+
+        <p>
+            Sizin de operasyonunuza nasıl hız kazandırabileceğimizi göstermek için bu hafta <strong>15 dakikalık ücretsiz bir canlı demo</strong> planlayabilir miyiz?
+            Canlı tanıtım sayfamızı ve demo formunu hemen incelemek isterseniz:
+            <a href="https://demirtas-app-production.up.railway.app/landing/" target="_blank">https://demirtas-app-production.up.railway.app/landing/</a>
+        </p>
+
         <p>Uygun olduğunuz gün ve saati paylaşmanız yeterli; dilerseniz Sivas'taki yerinizde de ziyaret edebiliriz.</p>
-        <p class="mb-0">Saygılarımla,<br><strong>[Adınız Soyadınız]</strong><br>YapıPro ERP Bölge Satış Uzmanı | 0 (346) 000 00 00</p>
+
+        <div class="email-signature">
+            Saygılarımla,<br>
+            <strong>[Adınız Soyadınız]</strong><br>
+            YapıPro ERP Bölge Satış Uzmanı &nbsp;|&nbsp; 0 (346) 000 00 00 &nbsp;|&nbsp; satis@yapiproerp.com
+        </div>
     </div>
-</div>
+</section>
+
+<script>
+function copyEmailText(btn) {
+    const text = document.getElementById('emailTemplateBody').innerText.trim();
+    if (!navigator.clipboard) return;
+    navigator.clipboard.writeText(text).then(function () {
+        const orig = btn.innerHTML;
+        btn.innerHTML = '<i class="bi bi-check2"></i> Kopyalandı';
+        setTimeout(function () { btn.innerHTML = orig; }, 2000);
+    });
+}
+</script>
 
 </body>
 </html>

@@ -17,3 +17,13 @@ npx expo start
 ```
 
 > **Canlı API Adresi:** Uygulama varsayılan olarak canlı Railway sunucusuna (`https://demirtas-app-production.up.railway.app/api/sync.php`) bağlanır. Android APK derlemek için `npx eas-cli build -p android --profile preview` komutunu kullanabilirsiniz.
+
+## Android APK İndirme & QR Kod
+- **Doğrudan APK İndir (`v1.0.0`):** https://expo.dev/artifacts/eas/fJX37XvE8vWjOWlfGoE9iIxat9VbApmohZFJ-TLqhs4.apk
+- **EAS Build Sayfası:** https://expo.dev/accounts/a77sherif/projects/demirtas-saha-satis/builds/ac517e39-5f16-456a-9eb9-288a37a751b5
+
+<p>
+  <a href="https://expo.dev/artifacts/eas/fJX37XvE8vWjOWlfGoE9iIxat9VbApmohZFJ-TLqhs4.apk">
+    <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https%3A%2F%2Fexpo.dev%2Fartifacts%2Feas%2FfJX37XvE8vWjOWlfGoE9iIxat9VbApmohZFJ-TLqhs4.apk" alt="Demirtaş Saha Satış Android APK QR Kodu" width="180" height="180">
+  </a>
+</p>
