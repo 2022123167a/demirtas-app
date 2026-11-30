@@ -106,10 +106,15 @@ function requireLogin(): void
 function hasRole(array $allowedRoles): bool
 {
     $user = currentUser();
-    if ($user === null) {
+    if ($user === null || !isset($user['role'])) {
         return false;
     }
-    return in_array($user['role'], $allowedRoles, true);
+    $userRole = strtolower(trim((string) $user['role']));
+    $normalizedAllowed = array_map(
+        static fn(string $r): string => strtolower(trim($r)),
+        $allowedRoles
+    );
+    return in_array($userRole, $normalizedAllowed, true);
 }
 
 /**
