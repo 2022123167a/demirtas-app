@@ -1,54 +1,106 @@
 # Demirtaş Yapı Market ERP — Ön Muhasebe, Çoklu Depo ve Saha Satış Sistemi
 
-Sivas ve çevre illerde faaliyet gösteren yapı market ve hırdavat toptancıları için geliştirilmiş; veri aktarımı, rol bazlı yetkilendirme, çoklu depo stok takibi, GİB UBL-TR 1.2 e-Fatura, çek/nakit akışı yönetimi, salt okunur yapay zekâ asistanı ve çevrimdışı mobil saha satış uygulamasını içeren uçtan uca ERP çözümü.
-
-> **Canlı Demo (Railway):** https://demirtas-app-production.up.railway.app  
-> **Giriş Ekranı:** https://demirtas-app-production.up.railway.app/login.php  
-> **Tanıtım Sayfası (Landing):** https://demirtas-app-production.up.railway.app/landing/  
-> **Mobil Senkronizasyon API:** https://demirtas-app-production.up.railway.app/api/sync.php
+Sivas ve çevre illerde faaliyet gösteren yapı market ve hırdavat toptancıları için geliştirilmiş; veri aktarımı, rol bazlı yetkilendirme, çoklu depo stok takibi, GİB UBL-TR 1.2 e-Fatura, çek/nakit akışı yönetimi, salt okunur yerel yapay zekâ asistanı ve çevrimdışı mobil saha satış uygulamasını içeren uçtan uca ERP çözümü.
 
 ---
 
-## 1. Kurulum Adımları
+## 1. Canlı Bağlantılar ve Test Kullanıcıları
+
+| Servis / Kaynak | Bağlantı |
+|---|---|
+| **Canlı Web ERP (Railway)** | https://demirtas-app-production.up.railway.app |
+| **Giriş Ekranı** | https://demirtas-app-production.up.railway.app/login.php |
+| **Tanıtım Sitesi (Landing & Demo Formu)** | https://demirtas-app-production.up.railway.app/landing/ |
+| **Mobil Senkronizasyon API** | https://demirtas-app-production.up.railway.app/api/sync.php |
+| **Demo Talep Kayıt API** | https://demirtas-app-production.up.railway.app/api/demo_request.php |
+| **GitHub Deposu** | https://github.com/2022123167a/demirtas-app |
+
+### Test Kullanıcıları (4 Rol)
+
+| Rol | Kullanıcı Adı | E-posta | Varsayılan Test Şifresi | Yetki Kapsamı |
+|---|---|---|---|---|
+| **Patron** | `patron` | `patron@demirtasyapi.com` | `password` *(veya yerel kurulumda `123456`)* | Tüm modüller, Risk/Bloke sipariş onayı, Patron Paneli, Denetim Kaydı (`audit_logs`), YZ Asistanı |
+| **Muhasebe** | `muhasebe` | `muhasebe@demirtasyapi.com` | `password` | Cariler, Bloke/Risk yönetimi, Yaşlandırma, Faturalar, Tahsilat/Çek, Stok görüntüleme |
+| **Depo** | `depo` | `depo@demirtasyapi.com` | `password` | Anlık Stoklar, Depolar Arası Transfer (`MERKEZ` ↔ `OSB`), Kısmi İrsaliye, Stok Geçmişi |
+| **Saha Satış** | `satisci` | `satisci@demirtasyapi.com` | `password` | Cariler, Sipariş Oluşturma, Mobil Saha Satış Uygulaması (`api/sync.php`) |
+
+*(Not: `schema.sql` içindeki seed şifreleri bcrypt hash formatındadır; canlı müşteri geçişinde `password_hash()` ile güçlü şifrelerle değiştirilmelidir.)*
+
+---
+
+## 2. Kurulum Adımları (Yerel XAMPP)
 
 1. **Veritabanını Oluşturun:**
    - XAMPP (Apache + MySQL/MariaDB) servislerini başlatın.
    - `schema.sql` dosyasını phpMyAdmin veya MySQL CLI üzerinden içe aktarın (`demirtas_erp` veritabanını, tabloları, depoları ve 4 test kullanıcısını oluşturur).
 2. **Veritabanı Ayarları:**
-   - `config/db.php` dosyası `127.0.0.1`, kullanıcı `root`, şifre `""` ve `utf8mb4` ayarlarıyla hazırdır.
+   - `config/db.php` dosyası ortam değişkeni bulunmadığında otomatik olarak yerel XAMPP ayarlarına (`127.0.0.1`, port `3306`, veritabanı `demirtas_erp`, kullanıcı `root`, şifre `""`, `utf8mb4`) bağlanır.
 3. **Eski Verilerin Aktarımı (CSV Migration):**
    - Tarayıcıdan canlı ortamda `https://demirtas-app-production.up.railway.app/import.php` (yerel XAMPP'ta `http://localhost/demirtas-erp/import.php`) adresini çalıştırın.
    - `data/cariler.csv` (312 satır) ve `data/urunler.csv` (498 satır) temizlenip aktarıldıktan sonra otomatik olarak `migration_report.php` rapor ekranına yönlendirileceksiniz.
 4. **Sisteme Giriş:**
-   - `login.php` üzerinden aşağıdaki deneme kullanıcılarıyla giriş yapabilirsiniz.
+   - `login.php` üzerinden yukarıdaki deneme kullanıcılarıyla giriş yapabilirsiniz.
 
 ---
 
-## 2. Deneme Kullanıcıları
+## 3. Bulut Yayın (Railway) ve Mobil APK Derleme Adımları
 
-| Rol | Kullanıcı Adı | Yetki Kapsamı |
-|---|---|---|
-| **Patron** | `patron` | Tüm modüller, Risk/Bloke sipariş onayı, Patron Paneli, Denetim Kaydı (`audit_logs`), YZ Asistanı |
-| **Muhasebe** | `muhasebe` | Cariler, Bloke/Risk yönetimi, Yaşlandırma, Faturalar, Tahsilat/Çek, Stok görüntüleme |
-| **Depo** | `depo` | Anlık Stoklar, Depolar Arası Transfer (`MERKEZ` ↔ `OSB`), Kısmi İrsaliye, Stok Geçmişi |
-| **Saha Satış** | `satisci` | Cariler, Sipariş Oluşturma, Mobil Saha Satış API (`api/sync.php`) |
+### A. Railway (PHP 8.2 + MySQL) Dağıtımı
+Proje kök dizinindeki `nixpacks.toml`, `Procfile` ve `composer.json` dosyaları Railway üzerinde PHP 8.2 ve gerekli eklentileri (`pdo_mysql`, `mysqli`, `mbstring`, `xml`) otomatik etkinleştirerek `php -S 0.0.0.0:$PORT -t .` komutuyla sunucuyu başlatır.
 
-*(Not: `schema.sql` içindeki seed şifreleri bcrypt formatındadır; gerekirse `password_hash('123456', PASSWORD_DEFAULT)` ile güncelleyebilirsiniz.)*
+1. Railway projesinde GitHub deposunu (`2022123167a/demirtas-app`) bağlayın.
+2. **+ New → Database → Add MySQL** ile MySQL veritabanı servisi ekleyin.
+3. Web servisinin **Variables** sekmesinde MySQL ortam değişkenlerini bağlayın:
+   - `MYSQLHOST=${{MySQL.MYSQLHOST}}`
+   - `MYSQLPORT=${{MySQL.MYSQLPORT}}`
+   - `MYSQLDATABASE=${{MySQL.MYSQLDATABASE}}`
+   - `MYSQLUSER=${{MySQL.MYSQLUSER}}`
+   - `MYSQLPASSWORD=${{MySQL.MYSQLPASSWORD}}`
+   - *(Alternatif olarak `MYSQL_URL=${{MySQL.MYSQL_URL}}` veya `DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USER`, `DB_PASS` değişkenleri de `config/db.php` tarafından desteklenir.)*
+4. Veritabanı şemasını aktardıktan sonra `import.php` ile CSV verilerini yükleyin. *(Kurulum tamamlandıktan sonra geçici kurulum betikleri güvenlik amacıyla depodan kaldırılmıştır.)*
+
+### B. Mobil Uygulama (`mobile-app/`) ve Android APK Derlemesi (Expo EAS)
+Mobil uygulama **Expo SDK 58** (`react-native@0.88.1`) ile yapılandırılmıştır ve varsayılan olarak canlı `https://demirtas-app-production.up.railway.app/api/sync.php` ucuna bağlanır.
+
+```bash
+cd mobile-app
+npm install
+
+# Yerel test (iOS / Android Expo Go SDK 58)
+npx expo start -c
+
+# Kurulabilir Android APK derlemesi (EAS Build — eas.json preview profili: buildType=apk)
+npx eas-cli login
+npx eas-cli build -p android --profile preview
+```
 
 ---
 
-## 3. Mimari Kararlar
+## 4. Mimari Kararlar
 
 - **Rol Bazlı Yetkilendirme (RBAC) & Güvenlik:** Tüm sayfalarda `includes/auth.php` ile sunucu tarafı rol kontrolü (`requireRole` → HTTP 403), CSRF token doğrulaması (`hash_equals`), XSS için `e()` (`htmlspecialchars`) ve her kritik işlemde `audit_logs` kaydı uygulanır.
 - **Hareket Bazlı Çoklu Depo Stoğu:** Ürün stokları statik bir kolonda değil, `stock_movements` tablosundaki imzalı (`+/-`) hareketlerin toplamından dinamik hesaplanır. Böylece `stok_gecmisi.php` üzerinden herhangi bir geçmiş tarihteki envanter birebir çıkarılabilir.
 - **Kuruş Hassasiyeti & UBL-TR 1.2 XML:** `includes/finance.php` satır ve fatura altı genel iskontoyu oransal dağıtarak `%20`, `%10`, `%18`, `%1` KDV kırılımlarını kuruş hassasiyetinde hesaplar; `efatura_xml.php` geçerli GİB UBL-TR 1.2 XML belgesi üretir.
 - **Çevrimdışı Mobil Senkronizasyon (Idempotency):** Mobil uygulama (`mobile-app/`) internet yokken `AsyncStorage` içine UUID v4 (`client_uuid`) ile sipariş kaydeder. `api/sync.php` aynı `client_uuid` değerini tekrar aldığında mükerrer sipariş oluşturmaz, `already_synced` döner.
-- **Salt Okunur (Read-Only) Yapay Zekâ Güvenliği:** `ai_asistan.php` üretilen SQL'i çalıştırmadan önce `validateReadOnlySql()` ile denetler; yalnızca tekil `SELECT` sorgularına izin verir, `INSERT`/`UPDATE`/`DELETE`/`DROP`/`;` ifadelerini kesinlikle engeller.
+- **Salt Okunur (Read-Only) Yerel Akıllı Patron Asistanı:** `ai_asistan.php` harici API/kota kesintilerinden etkilenmeden yerel veritabanında kural tabanlı akıllı Türkçe → SQL analizi yapar; `validateReadOnlySql()` + `SET SESSION TRANSACTION READ ONLY` çift katmanlı güvenliği ile `SELECT` dışındaki tüm işlemleri engeller.
+- **Tanıtım Sitesi ve Lead Yakalama:** `landing/index.html` üzerindeki demo formu `api/demo_request.php` ucuna POST ile bağlanarak talepleri `demo_requests` MySQL tablosuna kaydeder ve ardından GA4 (`generate_lead`) ile Meta Pixel (`Lead`) olaylarını tetikler.
 
 ---
 
-## 4. Veri Aktarım Özeti ve Varsayımlar
+## 5. Veri Aktarım Özeti ve Otomatik Testler
 
 - **Cariler (`data/cariler.csv` — 312 satır):** Eksik/mükerrer cari kodları veritabanı seviyesinde kontrol edilerek otomatik benzersiz kodlara dönüştürülür; `Not` sütununda `Konkordato`, `KAPANDI`, `kapalı` geçen cariler otomatik bloke edilir (`is_credit_blocked = 1`).
 - **Ürünler (`data/urunler.csv` — 498 satır):** `"KDV dahil"` satış fiyatları KDV oranına bölünerek KDV hariç tutara çevrilir; `"sorulacak"` veya `"-"` olanlar `rejected` olarak loglanır; negatif stoklar `0` olarak düzeltilip `fixed` statüsüyle raporlanır; `1 torba = 50 kg` gibi ifadeler `conversion_factor` ve `base_unit` alanlarına ayrıştırılır.
+- **Veri Aktarım Raporu:** `migration_report.php` ekranından çalıştırma bazlı özet, filtreleme, **CSV dışa aktarma** ve **PDF yazdırma** alınabilir.
 - **Otomatik Testler:** `C:\xampp\php\php.exe tests\run_tests.php` komutu ile KDV, iskonto, yaşlandırma ve depo stok hesaplamaları doğrulanabilir (15/15 test başarılı).
+
+---
+
+## 6. Yarım Kalan Kısımlar, Bilinen Sınırlar ve Varsayımlar
+
+1. **GİB e-Fatura Özel Entegratör Gönderimi:** `efatura_xml.php` GİB şemasına uygun geçerli **UBL-TR 1.2 XML** çıktısı üretir ve indirilebilir hale getirir; ancak gerçek mali mühür / özel entegratör SOAP/REST servisine (QNB, Uyumsoft, Foriba vb.) canlı gönderim adımı ticari sözleşme gerektirdiğinden kapsam dışında bırakılmıştır.
+2. **GA4 ve Meta Pixel Ölçüm Kimlikleri:** `landing/index.html` içerisinde Google Analytics 4 (`generate_lead`) ve Meta Pixel (`Lead`) dönüşüm olayları teknik olarak tam entegredir; ancak kullanılan `G-YAPIPROERP1` ve `123456789012345` kimlikleri **demo/test kimlikleridir** — canlı reklam yayını öncesinde firmanın gerçek ölçüm ID'leriyle değiştirilmelidir.
+3. **Yapay Zekâ Patron Asistanı (`ai_asistan.php`):** Harici LLM API servislerindeki yoğunluk/kota hataları nedeniyle sistem, internet veya API anahtarı gerektirmeyen **yerel kural tabanlı akıllı SQL motoruna** geçirilmiştir; serbest uçlu her soruyu değil, tanımlı temel ERP sorgu kategorilerini (borç, çimento/satış, kritik stok, bloke cari, vadeli çek, sipariş, fatura, genel özet) yanıtlar.
+4. **Mobil Uygulama Mağaza Yayını:** Mobil uygulama **Expo Go (SDK 58)** üzerinde canlı test edilebilir ve **EAS Build** ile doğrudan kurulabilir Android `.apk` üretimi yapılandırılmıştır; Google Play Store / Apple App Store mağaza yayın süreçleri (geliştirici hesap onayı) kapsam dışıdır.
+5. **Demo Video Dosyası:** `pazarlama/08_Demo_Video_Senaryosu.md` içinde 45 saniyelik eksiksiz çekim planı, seslendirme metni ve prodüksiyon yönergeleri hazırlanmıştır; son montajlı `.mp4` video kaydı sahada/ekran kaydı ile çekilmek üzere prodüksiyon aşamasına bırakılmıştır.
+6. **Güvenlik Varsayımı (Test Şifreleri):** Demo ve değerlendirme kolaylığı için başlangıç kullanıcılarında basit test şifreleri tutulmuştur; gerçek üretim kurulumunda tüm kullanıcı şifrelerinin değiştirilmesi ve `import.php` erişiminin yalnızca yönetici oturumuyla kısıtlanması önerilir.
