@@ -51,22 +51,36 @@ if (hasRole(['patron']) && isset($pdo) && $pdo instanceof PDO) {
         .erp-navbar {
             background: linear-gradient(135deg, var(--brand-primary) 0%, var(--brand-secondary) 100%);
             box-shadow: 0 2px 12px rgba(26, 60, 110, 0.2);
+            padding-top: 0.45rem;
+            padding-bottom: 0.45rem;
         }
         .erp-navbar .navbar-brand {
             font-weight: 700;
-            letter-spacing: 0.3px;
+            font-size: 1.08rem;
+            letter-spacing: 0.2px;
+            white-space: nowrap;
+            margin-right: 0.75rem;
+            flex-shrink: 0;
         }
         .erp-navbar .nav-link {
-            color: rgba(255, 255, 255, 0.85);
+            color: rgba(255, 255, 255, 0.88);
             font-weight: 500;
+            font-size: 0.86rem;
+            white-space: nowrap;
+            display: inline-flex;
+            align-items: center;
             border-radius: 0.375rem;
-            padding: 0.45rem 0.75rem;
+            padding: 0.38rem 0.52rem;
             transition: background-color 0.15s, color 0.15s;
         }
         .erp-navbar .nav-link:hover,
         .erp-navbar .nav-link.active {
             color: #fff;
             background-color: rgba(255, 255, 255, 0.16);
+        }
+        .erp-navbar .erp-user-box {
+            flex-shrink: 0;
+            white-space: nowrap;
         }
         .card-erp {
             border: none;
@@ -99,8 +113,8 @@ if (hasRole(['patron']) && isset($pdo) && $pdo instanceof PDO) {
 </head>
 <body>
 
-<nav class="navbar navbar-expand-lg navbar-dark erp-navbar mb-4 no-print">
-    <div class="container-fluid px-3 px-lg-4">
+<nav class="navbar navbar-expand-xl navbar-dark erp-navbar mb-4 no-print">
+    <div class="container-fluid px-3">
         <a class="navbar-brand d-flex align-items-center gap-2" href="index.php">
             <i class="bi bi-building-fill-gear fs-5 text-warning"></i>
             <span>Demirtaş ERP</span>
@@ -112,7 +126,7 @@ if (hasRole(['patron']) && isset($pdo) && $pdo instanceof PDO) {
         </button>
 
         <div class="collapse navbar-collapse" id="erpNavbarNav">
-            <ul class="navbar-nav me-auto mb-2 mb-lg-0 gap-1">
+            <ul class="navbar-nav me-auto mb-2 mb-xl-0 align-items-xl-center">
                 <li class="nav-item">
                     <a class="nav-link <?= $currentPage === 'index.php' ? 'active' : '' ?>" href="index.php">
                         <i class="bi bi-speedometer2 me-1"></i>Kontrol Paneli
@@ -212,11 +226,13 @@ if (hasRole(['patron']) && isset($pdo) && $pdo instanceof PDO) {
                     </a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link <?= $currentPage === 'demo_talepleri.php' ? 'active' : '' ?>" href="demo_talepleri.php">
+                    <a class="nav-link d-inline-flex align-items-center <?= $currentPage === 'demo_talepleri.php' ? 'active' : '' ?>" href="demo_talepleri.php">
                         <i class="bi bi-envelope-paper-fill me-1"></i>Demo Talepleri
-                        <span class="badge rounded-pill <?= $newDemoRequestCount > 0 ? 'bg-danger' : 'bg-light bg-opacity-25 text-white' ?> ms-1">
-                            <?= $newDemoRequestCount ?>
-                        </span>
+                        <?php if ($newDemoRequestCount > 0): ?>
+                            <span class="badge rounded-pill bg-danger ms-1" style="font-size: 0.68rem;">
+                                <?= $newDemoRequestCount ?>
+                            </span>
+                        <?php endif; ?>
                     </a>
                 </li>
                 <li class="nav-item">
@@ -236,14 +252,14 @@ if (hasRole(['patron']) && isset($pdo) && $pdo instanceof PDO) {
             </ul>
 
             <?php if ($currentUser !== null): ?>
-            <div class="d-flex align-items-center gap-3 text-white">
-                <div class="text-end lh-sm d-none d-md-block">
-                    <div class="fw-semibold small"><?= e($currentUser['full_name']) ?></div>
-                    <span class="badge bg-light text-primary" style="font-size: 0.72rem;">
+            <div class="d-flex align-items-center gap-2 text-white ms-xl-2 erp-user-box">
+                <div class="text-end lh-sm d-none d-xl-block">
+                    <div class="fw-semibold" style="font-size: 0.82rem;"><?= e($currentUser['full_name']) ?></div>
+                    <span class="badge bg-light text-primary" style="font-size: 0.68rem;">
                         <?= e(roleLabel($currentUser['role'])) ?>
                     </span>
                 </div>
-                <a href="logout.php" class="btn btn-outline-light btn-sm"
+                <a href="logout.php" class="btn btn-outline-light btn-sm text-nowrap px-2 py-1"
                    onclick="return confirm('Oturumu kapatmak istediğinize emin misiniz?')">
                     <i class="bi bi-box-arrow-right me-1"></i>Çıkış
                 </a>
