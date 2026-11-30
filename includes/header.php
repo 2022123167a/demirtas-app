@@ -11,6 +11,21 @@ $currentUser = currentUser();
 $currentPage = basename($_SERVER['PHP_SELF'] ?? 'index.php');
 $pageTitle   = $pageTitle ?? 'Demirtaş ERP';
 $flashes     = getFlashes();
+
+// Patron menüsü için bekleyen "Yeni" demo talep sayısı
+$newDemoRequestCount = 0;
+if (hasRole(['patron']) && isset($pdo) && $pdo instanceof PDO) {
+    try {
+        $newDemoRequestCount = (int) $pdo->query("SELECT COUNT(*) FROM demo_requests WHERE durum = 'Yeni'")->fetchColumn();
+    } catch (Throwable) {
+        try {
+            // Eski tabloda durum sütunu henüz eklenmediyse toplam kayıt sayısını göster
+            $newDemoRequestCount = (int) $pdo->query('SELECT COUNT(*) FROM demo_requests')->fetchColumn();
+        } catch (Throwable) {
+            $newDemoRequestCount = 0;
+        }
+    }
+}
 ?>
 <!DOCTYPE html>
 <html lang="tr">
@@ -194,6 +209,14 @@ $flashes     = getFlashes();
                 <li class="nav-item">
                     <a class="nav-link <?= $currentPage === 'patron_paneli.php' ? 'active' : '' ?>" href="patron_paneli.php">
                         <i class="bi bi-graph-up-arrow me-1"></i>Patron Paneli
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link <?= $currentPage === 'demo_talepleri.php' ? 'active' : '' ?>" href="demo_talepleri.php">
+                        <i class="bi bi-envelope-paper-fill me-1"></i>Demo Talepleri
+                        <span class="badge rounded-pill <?= $newDemoRequestCount > 0 ? 'bg-danger' : 'bg-light bg-opacity-25 text-white' ?> ms-1">
+                            <?= $newDemoRequestCount ?>
+                        </span>
                     </a>
                 </li>
                 <li class="nav-item">

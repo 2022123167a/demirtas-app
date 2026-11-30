@@ -82,6 +82,7 @@ try {
             kullanici_sayisi VARCHAR(40) DEFAULT NULL,
             il VARCHAR(60) DEFAULT NULL,
             paket VARCHAR(60) DEFAULT NULL,
+            durum VARCHAR(30) NOT NULL DEFAULT 'Yeni',
             ip_adresi VARCHAR(45) DEFAULT NULL,
             created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
         ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci"
